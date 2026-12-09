@@ -288,7 +288,7 @@ body.ready .line>span{transform:none;opacity:1}
 .brand svg{font-size:1.5rem;color:var(--accent)}
 .hdr nav{flex:1;min-width:0}
 .nav{display:none}
-@media (min-width:1200px){.nav{display:flex;gap:1.4rem;font-size:1rem;white-space:nowrap}.menu-btn{display:none}}
+@media (min-width:1200px){.nav{display:flex;gap:clamp(.65rem,1.1vw,1.35rem);font-size:clamp(.84rem,.95vw,.98rem);white-space:nowrap}.menu-btn{display:none}}
 
 /* small screens: clock on the left, menu on the right, the pull cord hangs between them */
 @media (max-width:1199.98px){.hdr nav{display:none}.hdr__right{flex:1;justify-content:space-between}}
@@ -334,8 +334,8 @@ html[data-mode="dark"] .hero::before{opacity:1}
 body.ready .fig{opacity:1;transform:translate(-50%,0)}
 @media (min-width:1024px){
   .hero__stage{z-index:2}
-  .fig{top:15.5rem;bottom:auto;width:min(calc(100% - var(--bar-h) - 17.5rem),33rem);height:min(calc(100% - var(--bar-h) - 17.5rem),33rem);aspect-ratio:1/1;left:auto;right:calc(max(0px,(100% - var(--container-shell)) / 2) + var(--gut-lg));transform:translateY(2.5rem)}
-  body.ready .fig{transform:none}
+  .fig{top:50%;bottom:auto;width:min(36vw,calc(100svh - var(--bar-h) - 11.5rem),31rem);height:min(36vw,calc(100svh - var(--bar-h) - 11.5rem),31rem);aspect-ratio:1/1;left:auto;right:calc(max(0px,(100% - var(--container-shell)) / 2) + var(--gut-lg));transform:translateY(-48%)}
+  body.ready .fig{transform:translateY(-50%)}
 }
 .fig__wm{position:absolute;left:50%;translate:-50% 0;bottom:42%;white-space:nowrap;pointer-events:none;user-select:none;font-weight:700;line-height:1;letter-spacing:-.02em;color:rgba(255,255,255,.62);font-size:4.25rem}
 @media (min-width:640px) and (max-width:1023.98px){.fig__wm{font-size:8rem}}
@@ -631,8 +631,8 @@ html:not([data-mode="dark"]) .story__when{color:#5C4242}
   .story__pin{padding:0 0 1.5rem}
   .story__stage{grid-template-columns:1fr;gap:0}
   .story__clock{top:0;padding-top:calc(var(--hdr-h,4.4rem) + 1rem)!important;height:auto;margin:0 -1.25rem;padding:1.25rem 1.25rem .9rem;z-index:3;justify-content:flex-start;
-    background:#F4F1EE;border-bottom:1px solid rgba(26,24,24,.1);box-shadow:0 10px 16px -12px rgba(26,24,24,.25)}
-  html[data-mode="dark"] .story__clock{background:#171515;border-bottom-color:rgba(232,228,224,.08);box-shadow:0 10px 16px -12px rgba(0,0,0,.7)}
+    background:#EFF3F8;border-bottom:1px solid rgba(13,19,30,.1);box-shadow:0 10px 16px -12px rgba(13,19,30,.2)}
+  html[data-mode="dark"] .story__clock{background:#0D121C;border-bottom-color:rgba(148,163,184,.12);box-shadow:0 10px 16px -12px rgba(0,0,0,.75)}
   .story__bg{display:none}
   .story__clock .eyebrow{display:none}
   .story__h{margin-top:0;font-size:1.6rem}
@@ -979,7 +979,7 @@ html:not([data-mode="dark"]) .spill{mix-blend-mode:normal;background:linear-grad
   .doors__dots i{width:.4rem;height:.4rem;border-radius:999px;background:rgba(var(--fg-rgb),.2);transition:width .35s cubic-bezier(.16,1,.3,1),background .35s}
   .doors__dots i.on{width:1.3rem;background:var(--foreground)}
   .doors__hint{display:none}
-  .paint{font-size:2.15rem;max-width:none;white-space:nowrap;align-self:flex-start;text-align:left;margin:.25rem 0 .5rem}
+  .paint{font-size:clamp(1.65rem,6.4vw,2.25rem);max-width:100%;white-space:normal;text-wrap:balance;align-self:flex-start;text-align:left;margin:.25rem 0 .5rem}
 }
 
 /* "Click to enter" badge that follows the cursor over a door */
@@ -4212,7 +4212,7 @@ html[data-mode="dark"] .sc-verified {
 }
 @media (min-width: 960px) {
   .sc-proof {
-    grid-template-columns: 1.15fr 0.85fr;
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
   }
 }
 .sc-code {
@@ -4903,4 +4903,148 @@ html[data-mode="dark"] .sc-bento-card::before {
 @media (prefers-reduced-motion: reduce) {
   .marquee__track { animation: none; }
   [data-reveal] { opacity: 1; transform: none; transition: none; }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   GLOBAL RESPONSIVE FIT & ALIGNMENT POLISH (MOBILE · TABLET · DESKTOP)
+   ══════════════════════════════════════════════════════════════ */
+html, body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+/* Prevent wide code blocks or device stages from stretching CSS grid tracks */
+.sc-device-col,
+.sc-info-col,
+.sc-code,
+.sc-code__body,
+.sc-bento,
+.sc-bento-card,
+.sc-arch-info,
+.sc-arch-stage,
+.hero__left,
+.hero__right,
+.hero__metric {
+  min-width: 0;
+}
+
+/* Responsive ASCII card sizing across mobile (320px+) and ultra-wide desktops */
+.sf__ascii-card {
+  width: 100%;
+  min-width: 0;
+}
+.sf__ascii {
+  font-size: clamp(4.1px, 1.18vw, 7.2px);
+  line-height: 1.14;
+}
+@media (min-width: 1024px) {
+  .sf__ascii {
+    font-size: clamp(5px, 0.61vw, 7.1px);
+  }
+}
+
+/* Small & Extra-Small Phone Alignment (<= 639px) */
+@media (max-width: 639.98px) {
+  .hdr__in {
+    gap: 0.65rem;
+    padding-block: 0.9rem;
+  }
+  .hdr__right {
+    gap: 0.45rem;
+  }
+  .theme-btn {
+    min-height: 34px;
+    padding: 0 0.62rem;
+    font-size: 0.72rem;
+  }
+  .fig__actions {
+    left: 4%;
+    right: 4%;
+    bottom: 5%;
+    gap: 0.4rem;
+    justify-content: center;
+  }
+  .fig__actions .fig__card,
+  .fig__actions .fig__mute,
+  .fig__actions .fig__reel {
+    min-height: 36px;
+    padding: 0 0.72rem;
+    font-size: 0.72rem;
+  }
+  .hero__content {
+    padding-top: 5.25rem;
+    gap: 1.35rem;
+  }
+  .hero__bar {
+    font-size: 0.66rem;
+    gap: 0.5rem;
+  }
+  .sc-head,
+  .sc-gh-head {
+    gap: 0.9rem;
+  }
+  .sc-unit__actions {
+    width: 100%;
+  }
+  .sc-code__top {
+    padding: 0.75rem 0.9rem;
+  }
+  .sc-code__body {
+    padding: 0.95rem;
+    font-size: 0.72rem;
+  }
+  .sf__cols {
+    grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr));
+    gap: 1.75rem 1.25rem;
+    margin-top: 3.5rem;
+  }
+  .sf__bot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .clock__lbl {
+    display: none;
+  }
+  .hero__bar .scroll {
+    white-space: nowrap;
+  }
+  .sc-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+    padding: 0.7rem;
+  }
+  .sc-cred-grid {
+    grid-template-columns: 1fr;
+  }
+  .ctas .pill {
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+  .ctas .pill__in {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Tablet Portrait & Small Laptop Comfort Zone (640px - 1023px) */
+@media (min-width: 640px) and (max-width: 1023.98px) {
+  .hero__content {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .doors__row {
+    gap: 1.15rem;
+  }
+  .unit {
+    max-width: min(14.5rem, calc((100svh - 19.5rem) / 2.25));
+  }
+  .sf__ascii {
+    font-size: clamp(5.6px, 1.1vw, 7.4px);
+  }
 }
