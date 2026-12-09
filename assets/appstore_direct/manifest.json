@@ -1,0 +1,49 @@
+{
+  "renal": {
+    "title": "SIMATS Renal Calculi",
+    "seller": "SAVEETHA INSTITUTE OF MEDICAL AND TECHNICAL SCIENCES",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/9c/ee/b89cee16-c9aa-2746-e9da-721b0bc81eb2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/0a/83/0a0a8343-ec00-fa8f-f0de-c393610c61e8/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-03-24_at_16.11.52.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/01/a2/9401a228-4c6d-3bed-1e53-70d0dd1a2656/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-03-24_at_16.15.07.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/29/2d/77292d15-8bef-345c-4408-32f881a2d1a6/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-03-24_at_16.15.10.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/ae/9b/81ae9bb8-1790-c173-c306-66e40d4bb636/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-03-24_at_16.13.13.png/320x480bb.jpg"
+    ],
+    "ipadScreenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/90/f9/9590f9ff-83a4-d3ed-9f31-ad94a3030d63/Simulator_Screenshot_-_iPad_Air_13-inch__U0028M3_U0029_-_2026-03-24_at_16.05.45.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/ff/d3/35ffd3f2-b080-b821-ee15-8960d05e9119/Simulator_Screenshot_-_iPad_Air_13-inch__U0028M3_U0029_-_2026-03-24_at_16.06.09.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/d0/ab/6ad0abd4-6c72-9f87-d8b8-76c4ff4ea60d/Simulator_Screenshot_-_iPad_Air_13-inch__U0028M3_U0029_-_2026-03-24_at_16.07.48.png/360x480bb.jpg"
+    ],
+    "description": "SIMATS Renal Calculi \u2013 CT Scan Kidney Stone Analysis\n\n**Important Medical Disclaimer**\n\nSIMATS Renal Calculi is intended for educational and research purposes. The application generates computational analysis of CT scan images and is not a substitute for professional medical evaluation, diagnosis, or treatment. The results have not been established as a standalone basis for clinical decision-making. Always consult a qualified healthcare professional before making any medical decisions. Do not rely solely on this application to diagnose or manage a medical condition.\n\nSIMATS Renal Calculi is an advanced academic application designed to assist in the analysis of kidney stone conditions using CT scan images and deep learning techniques. Developed as part of a research initiative, the app explores how computational methods can support the identification and study of renal calculi (kidney stones).\n\nKey Features\n\nCT Scan Analysis\n  Upload CT scan images to analyze the presence of kidney stones using deep learning algorithms.\nAutomated Detection\n  The app processes images to identify patterns associated with renal calculi and provides analysis results.\n\n* **Result Management**\n  Save and manage analysis results securely within the app for future reference.\nDoctor Collaboration\n  Share results with medical professionals and receive feedback to support further understanding.\nResearch-Oriented Design\n  Built as an academic project to explore the integration of medical imaging and deep learning.\n\nImportant Disclaimer\n\nRenal Calculi is intended strictly for **educational and research purposes only**.\nThis app **does not provide medical diagnosis, treatment, or clinical advice**.\n\nThe results generated are based on computational models and should not be used as a substitute for professional medical evaluation. Always consult a qualified healthcare professional for any medical concerns.\n\nPrivacy & Data Handling\n\n* No personal data is collected without user awareness.\n* Image processing is handled securely within the app.\n* Users are informed before sharing any data with healthcare professionals.\n\nEmpowering research. Supporting learning. Enhancing understanding.",
+    "version": "1.1",
+    "rating": 0,
+    "ratingCount": 0,
+    "fileSizeBytes": "52020224"
+  },
+  "corecare": {
+    "title": "CoreCare",
+    "seller": "SAVEETHA INSTITUTE OF MEDICAL AND TECHNICAL SCIENCES",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/66/7d/c3667d8e-0789-aba6-6578-dce741d0ed5a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/a8/d1/3ba8d10f-4f19-8ac9-00ba-88b0b1a012e0/Simulator_Screenshot_-_iPhone_12_Pro_Max_-_2025-10-09_at_11.59.48.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/56/32/4e563259-ba7c-3d3a-dd0a-59d5bc16d9e9/Simulator_Screenshot_-_iPhone_12_Pro_Max_-_2025-10-09_at_11.59.58.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/aa/ef/c5aaef64-cf58-8906-d0af-f9934338dfea/Simulator_Screenshot_-_iPhone_12_Pro_Max_-_2025-10-09_at_13.20.45.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/5d/82/6d5d82de-a11f-2999-e223-d1c5fcd6becd/Simulator_Screenshot_-_iPhone_12_Pro_Max_-_2025-10-09_at_12.00.18.png/320x480bb.jpg"
+    ],
+    "ipadScreenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/39/27/5b392771-0d65-c756-540b-23a19f6eb646/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2025-10-09_at_12.01.51.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/80/c0/f280c0c1-ea2c-0368-e3f8-6d2c04981390/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2025-10-09_at_12.03.20.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/d7/8f/56d78f42-5b84-c548-d230-a6362686e589/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2025-10-09_at_12.03.05.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/d0/82/72d08268-68c3-7114-c809-9883767c6e0d/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2025-10-09_at_12.01.41.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/d2/01/cdd20153-9bef-97c6-10b8-b3b5b3db912a/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2025-10-09_at_12.03.50.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/6c/00/fd6c00f1-d141-2be3-0405-72a2295cbf77/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2025-10-09_at_12.02.56.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/e5/21/55e52178-de4b-b900-1640-a86e67d507c4/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2025-10-09_at_12.04.38.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/9c/61/ec9c618f-f880-0676-adc2-10781e9cddeb/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2025-10-09_at_12.03.30.png/360x480bb.jpg"
+    ],
+    "description": "Disclaimer: CoreCare is intended for general wellness and lifestyle management only. It does not provide medical diagnosis or treatment advice. Always seek the advice of a qualified healthcare professional before making any medical decisions or changes to your health routine. CoreCare is your all-in-one wellness companion, designed to make managing your health and achieving your wellness goals simple and rewarding.With intuitive tools for tracking nutrition, fitness, hydration, mood, and vital stats, CoreCare delivers actionable insights and motivation every step of the way",
+    "version": "2.0",
+    "rating": 0,
+    "ratingCount": 0,
+    "fileSizeBytes": "16032768"
+  }
+}

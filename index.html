@@ -1,0 +1,1557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Barani S — Mobile App Developer | iOS (SwiftUI), Android (Kotlin/Compose) &amp; Flutter</title>
+
+<!-- Google Schema.org Person Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Barani S",
+  "jobTitle": "Mobile Application Developer (iOS & Android)",
+  "email": "barani2504s@gmail.com",
+  "telephone": "+91 7207360597",
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "SIMATS Engineering"
+  },
+  "knowsAbout": [
+    "iOS Development",
+    "Swift",
+    "SwiftUI",
+    "UIKit",
+    "Android Development",
+    "Kotlin",
+    "Jetpack Compose",
+    "Hilt",
+    "Room",
+    "Flutter",
+    "React Native",
+    "TensorFlow Lite",
+    "YOLOv8"
+  ],
+  "sameAs": [
+    "https://github.com/Barani2504",
+    "https://www.linkedin.com/in/barani-s-4a479930b",
+    "https://apps.apple.com/in/developer/saveetha-institute-of-medical-and-technical-sciences/id1800660344"
+  ]
+}
+</script>
+
+<!-- Fonts & Preload -->
+<link rel="preload" href="fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+<meta name="description" content="Barani S — Mobile Application Developer (B.E. 2022–2026). Native iOS (Swift, SwiftUI, TFLite YOLOv8) with 3+ live Apple App Store apps, Android (Kotlin, Jetpack Compose, Hilt, Room, CameraX), Flutter, React Native &amp; Full-Stack systems." />
+<meta name="theme-color" content="#F2F5F9" />
+<meta property="og:title" content="Barani S — Mobile App Developer (iOS &amp; Android)">
+<meta property="og:description" content="Native iOS &amp; Android developer: 3+ App Store healthcare apps, AshCrypt (290+ Kotlin files), CoreCare PPG, VoxBuds Flutter, NOVA &amp; CodeGoAI.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/hero-portrait.webp">
+<link rel="icon" type="image/png" href="assets/renal-icon-appstore.png">
+<link rel="stylesheet" href="css/style.css?v=5.0">
+</head>
+
+<body>
+
+<!-- ============ Scroll Progress Hairline ============ -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============ Skip link ============ -->
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ Stacking Loader ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="ld__bg"></div>
+  <div class="ld__stack">
+    <div class="ld__pill" style="--k:0;--c:#0F172A;--t:#F1F5F9;--dir:1"><span>Barani S</span></div>
+    <div class="ld__pill" style="--k:1;--c:#172E59;--t:#F1F5F9;--dir:-1"><span>iOS · Swift &amp; SwiftUI</span></div>
+    <div class="ld__pill" style="--k:2;--c:#0D473A;--t:#F1F5F9;--dir:1"><span>Android · Kotlin &amp; Compose</span></div>
+    <div class="ld__pill" style="--k:3;--c:#7C2D12;--t:#F8FAFC;--dir:-1"><span>Full-Stack · NestJS &amp; Judge0</span></div>
+    <div class="ld__pill" style="--k:4;--c:#3B1C63;--t:#F8FAFC;--dir:1"><span>On-Device TFLite &amp; PPG</span></div>
+    <div class="ld__pill" style="--k:5;--c:#38BDF8;--t:#0B0F17;--dir:-1"><span>App Store &amp; GitHub</span></div>
+  </div>
+  <div class="ld__hud">
+    <div class="ld__top"><span><b>Barani S</b> · Portfolio</span><span>iOS · Android · Flutter · Full-Stack</span></div>
+    <div class="ld__bot">
+      <p class="ld__num"><small>Opening up the work</small><span id="ldCount">000</span></p>
+      <div class="ld__bar"><i></i></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  var ld = document.getElementById('loader');
+  var count = document.getElementById('ldCount');
+  if (!ld) return;
+  var pills = ld.querySelectorAll('.ld__pill');
+  var startTime = null;
+  var isBot = /Lighthouse|HeadlessChrome|PageSpeed|insights/i.test(navigator.userAgent);
+  var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var duration = (isBot || prefersReduced) ? 0 : 480;
+  var finished = false;
+
+  function endLoader() {
+    if (finished) return;
+    finished = true;
+    ld.classList.add('out');
+    document.body.classList.add('ready');
+    window.__introReady = true;
+    window.dispatchEvent(new CustomEvent('intro:ready'));
+    setTimeout(function() {
+      try { ld.remove(); } catch(e){}
+    }, isBot ? 0 : 650);
+  }
+
+  if (isBot || prefersReduced) {
+    endLoader();
+    return;
+  }
+
+  function loop(now) {
+    if (!startTime) startTime = now;
+    var elapsed = now - startTime;
+    var p = Math.min(1, elapsed / duration);
+    var val = Math.floor(p * 100);
+    if (count) count.textContent = String(val).padStart(3, '0');
+    ld.style.setProperty('--p', p.toFixed(3));
+    pills.forEach(function(pill, idx) {
+      if (p >= (idx + 0.3) / (pills.length + 0.5)) {
+        pill.classList.add('on');
+      }
+    });
+    if (p < 1) {
+      requestAnimationFrame(loop);
+    } else {
+      setTimeout(endLoader, 120);
+    }
+  }
+
+  requestAnimationFrame(loop);
+  setTimeout(endLoader, 1500);
+})();
+</script>
+
+<!-- ============ Header ============ -->
+<header class="hdr rv">
+  <div class="shell hdr__in">
+    <nav aria-label="Primary">
+      <ul class="nav">
+        <li><button data-go="home" aria-current="page"><span>Home</span></button></li>
+        <li><button data-door="0"><span>iOS Apps</span></button></li>
+        <li><button data-door="1"><span>Android &amp; Flutter</span></button></li>
+        <li><button data-door="2"><span>Full-Stack &amp; RAG</span></button></li>
+        <li><button data-door="3"><span>On-Device ML</span></button></li>
+        <li><button data-go="showcase"><span>Projects</span></button></li>
+        <li><button data-go="about"><span>My story</span></button></li>
+        <li><button type="button" data-contact><span>Hire Me</span></button></li>
+      </ul>
+    </nav>
+    <div class="hdr__right">
+      <div class="chip clock" aria-label="Local time in Chennai">
+        <span class="clock__lbl">Chennai, IN</span>
+        <span class="clock__time tnum" data-time>--:--</span>
+        <span class="clock__sep" aria-hidden="true">•</span>
+        <span class="clock__date" data-date>-- ---</span><span class="clock__ds" data-dshort>-- ---</span>
+      </div>
+      <button type="button" class="chip theme-btn" id="themeBtn" aria-label="Toggle light or dark theme" title="Toggle Light / Dark Theme (or pull the cord)">
+        <span class="theme-btn__ico" aria-hidden="true">◐</span>
+        <span class="theme-btn__lbl" id="themeLbl">Dark</span>
+      </button>
+      <button class="chip menu-btn" id="menuBtn" style="min-height:44px;min-width:44px" aria-haspopup="dialog" aria-controls="navm" aria-label="Menu">
+        <span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="word">Menu</span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ Pull cord: light / dark switch ============ -->
+<div class="cord" id="cord">
+  <canvas class="cord__cv" aria-hidden="true"></canvas>
+  <button class="cord__hit" id="cordHit" role="switch" aria-checked="false" aria-label="Dark mode (pull the cord)"></button>
+</div>
+
+<main id="main">
+  <!-- ============ Hero ============ -->
+  <section id="home" class="hero" aria-label="Introduction">
+    <div class="hero__vig" aria-hidden="true"></div>
+
+    <div class="hero__stage" id="heroStage">
+      <div class="fig" id="fig" title="Barani S — Intro Video &amp; Portfolio Stage">
+        <span class="fig__wm" aria-hidden="true">BARANI</span>
+        <img id="figBase" src="assets/hero-portrait-bw.webp" alt="Barani S — Native iOS and Android App Developer" width="1024" height="1024" decoding="async" fetchpriority="high">
+        <video id="heroVideo" class="fig__video" src="assets/hero-video.mp4" poster="assets/hero-portrait.webp" autoplay muted loop playsinline preload="auto"></video>
+        <canvas id="figCanvas" aria-hidden="true"></canvas>
+        <div class="fig__actions">
+          <button type="button" class="fig__card" id="holoOpen" aria-haspopup="dialog" aria-controls="holo"><span style="color:#fde047">⚡</span> 24K Gold Card</button>
+          <button type="button" class="fig__mute" id="heroMuteBtn" aria-label="Toggle intro video sound" title="Unmute / Mute Hero Video">🔇 Sound</button>
+          <button type="button" class="fig__reel" id="reelOpen" aria-haspopup="dialog" aria-controls="reelModal"><span class="fig__reel-dot"></span> ⛶ Theater</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="shell hero__content">
+      <div class="hero__left">
+        <p class="eyebrow rv" style="--d:200ms">Mobile App Developer · B.E. Graduate (2022–2026) · SIMATS Intern</p>
+        <h1 class="h1">
+          <span class="sr-only">Hi, I'm Barani. I am an iOS Developer, Android Developer, Flutter Builder, On-Device ML Engineer and Full-Stack Developer.</span>
+          <span aria-hidden="true">
+            <span class="line"><span style="--d:250ms">Hi, I'm Barani.</span></span>
+            <span class="line"><span class="soft" style="--d:370ms">I am a</span></span>
+            <span class="cal-line">
+              <span class="cal rv" id="cal" style="--d:520ms">
+                <span class="cal__body">
+                  <span class="cal__stand"></span>
+                  <span class="cal__stack">
+                    <span class="cal__back"><span class="cal__holes"><i></i><i></i><i></i><i></i><i></i><i></i></span></span>
+                    <span class="cal__page" data-under><span class="cal__holes"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="cal__word">Android Developer</span><span class="cal__no">02 / 05</span><span class="cal__shade"></span></span>
+                    <span class="cal__leaf">
+                      <span class="cal__face"><span class="cal__holes"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="cal__word">iOS Developer</span><span class="cal__no">01 / 05</span><span class="cal__shade"></span></span>
+                      <span class="cal__rear"><span class="cal__holes"></span></span>
+                    </span>
+                  </span>
+                  <span class="cal__rings"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                </span>
+                <span class="cal__measure"></span>
+              </span>
+            </span>
+          </span>
+        </h1>
+
+        <div class="rating rv" style="--d:650ms">
+          <div class="stars">★★★★★</div>
+          <p>3+ Live App Store Apps · 290+ File Android App · 100+ Students Mentored</p>
+        </div>
+
+        <div class="hero__metrics rv" style="--d:700ms">
+          <div class="hero__metric"><b data-count="3" data-suffix="+">3+</b><small>App Store Ships</small></div>
+          <div class="hero__metric"><b data-count="290" data-suffix="+">290+</b><small>Kotlin Files (AshCrypt)</small></div>
+          <div class="hero__metric"><b data-count="100" data-suffix="+">100+</b><small>Students Mentored</small></div>
+          <div class="hero__metric"><b>8.0</b><small>B.E. CGPA (2022–26)</small></div>
+        </div>
+
+        <div class="ctas rv" style="--d:750ms">
+          <button type="button" class="pill pill--dark pill--arrow" data-contact>
+            <span class="pill__in">Hire Barani
+              <span class="pill__badge"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </span>
+          </button>
+          <button class="pill pill--outline" data-go="showcase">
+            <span class="pill__in">Explore Projects</span>
+          </button>
+          <a href="assets/Barani_Resume.pdf" target="_blank" rel="noopener noreferrer" class="pill pill--outline">
+            <span class="pill__in">Resume PDF ↗</span>
+          </a>
+        </div>
+
+        <div class="hero__links rv" style="--d:800ms">
+          <a href="https://github.com/Barani2504" target="_blank" rel="noopener noreferrer" class="hero__link-chip">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/></svg>
+            GitHub (34 Repos)
+          </a>
+          <a href="https://www.linkedin.com/in/barani-s-4a479930b" target="_blank" rel="noopener noreferrer" class="hero__link-chip">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://apps.apple.com/in/developer/saveetha-institute-of-medical-and-technical-sciences/id1800660344" target="_blank" rel="noopener noreferrer" class="hero__link-chip">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.63-.77 1.06-1.85.94-2.93-.91.04-2.02.61-2.67 1.37-.58.67-1.09 1.77-.95 2.82 1.02.08 2.05-.49 2.68-1.26z"/></svg>
+            Apple App Store
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__right">
+        <!-- Interactive Hero Card -->
+        <div class="hcard rv" id="hcard" role="button" tabindex="0" aria-label="Open project showcase" style="--d:850ms">
+          <div class="hcard__row">
+            <div class="hcard__tile" aria-hidden="true">
+              <img id="hcardIcon" src="assets/renal-icon-appstore.png" alt="SIMATS Renal Calculi App Icon" width="152" height="152" class="hcard__tile-img">
+              <span class="hcard__tile-badge" title="Live Project"></span>
+            </div>
+            <div class="hcard__panel">
+              <div class="slot">
+                <div class="slide active" data-i="0" data-door="0">
+                  <p class="slide__cap">Live on Apple App Store</p>
+                  <p class="slide__ttl">SIMATS Renal Calculi</p>
+                  <p class="slide__sub">SwiftUI · TFLite YOLOv8 · CT Scan AI</p>
+                </div>
+                <div class="slide" data-i="1" data-door="0" style="opacity:0;transform:translateY(12px)">
+                  <p class="slide__cap">Live on App Store &amp; Android</p>
+                  <p class="slide__ttl">CoreCare: Cardiac &amp; PPG</p>
+                  <p class="slide__sub">SwiftUI · CameraX PPG · 19 PHP APIs</p>
+                </div>
+                <div class="slide" data-i="2" data-door="1" style="opacity:0;transform:translateY(12px)">
+                  <p class="slide__cap">290+ Kotlin Files · GitHub</p>
+                  <p class="slide__ttl">AshCrypt (Codeingo)</p>
+                  <p class="slide__sub">Jetpack Compose · Hilt · Room · Tink AES</p>
+                </div>
+                <div class="slide" data-i="3" data-door="0" style="opacity:0;transform:translateY(12px)">
+                  <p class="slide__cap">Live on Apple App Store</p>
+                  <p class="slide__ttl">Hair Journey Tracker</p>
+                  <p class="slide__sub">SwiftUI · MVVM · Patient–Doctor Flows</p>
+                </div>
+                <div class="slide" data-i="4" data-door="1" style="opacity:0;transform:translateY(12px)">
+                  <p class="slide__cap">Flutter · iOS &amp; Android</p>
+                  <p class="slide__ttl">VoxBuds Mobile &amp; Web</p>
+                  <p class="slide__sub">Dart · Flutter · TypeScript + Vite</p>
+                </div>
+                <div class="slide" data-i="5" data-door="2" style="opacity:0;transform:translateY(12px)">
+                  <p class="slide__cap">Web Frontend &amp; NestJS Backend</p>
+                  <p class="slide__ttl">CodeGoAI Compiler</p>
+                  <p class="slide__sub">Vite/React · NestJS · Redis · Judge0</p>
+                </div>
+              </div>
+              <div class="hcard__ctrl">
+                <div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="arrows">
+                  <button class="rnd rnd--prev" id="hcardPrev" aria-label="Previous project" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg></button>
+                  <button class="rnd rnd--next" id="hcardNext" aria-label="Next project" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech Stack Chips -->
+        <div class="partners rv" style="--d:950ms">
+          <p class="partners__lbl">Core Engineering Stack</p>
+          <ul>
+            <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg>Swift &amp; SwiftUI</span></li>
+            <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg>Kotlin &amp; Compose</span></li>
+            <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg>Flutter &amp; React Native</span></li>
+            <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg>TFLite &amp; NestJS</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="shell hero__bar rv">
+      <span>Intern · Nov 17, 2025 – Present (SIMATS)</span>
+      <span class="mid">B.E. CSE (2022–2026) · Chennai, IN &amp; Remote</span>
+      <span class="scroll">Scroll to explore <i aria-hidden="true">↓</i></span>
+    </div>
+  </section>
+
+  <!-- ============ Continuous Tech Marquee ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Swift 5.9+</span><i>•</i><span>SwiftUI &amp; UIKit</span><i>•</i><span>TensorFlow Lite YOLOv8</span><i>•</i>
+      <span>Kotlin</span><i>•</i><span>Jetpack Compose</span><i>•</i><span>Hilt &amp; Room</span><i>•</i>
+      <span>CameraX PPG DSP</span><i>•</i><span>Flutter &amp; Dart</span><i>•</i><span>React Native</span><i>•</i>
+      <span>NestJS &amp; Redis</span><i>•</i><span>Judge0 + RAG</span><i>•</i><span>App Store Connect</span><i>•</i>
+      <span>Swift 5.9+</span><i>•</i><span>SwiftUI &amp; UIKit</span><i>•</i><span>TensorFlow Lite YOLOv8</span><i>•</i>
+      <span>Kotlin</span><i>•</i><span>Jetpack Compose</span><i>•</i><span>Hilt &amp; Room</span><i>•</i>
+      <span>CameraX PPG DSP</span><i>•</i><span>Flutter &amp; Dart</span><i>•</i><span>React Native</span><i>•</i>
+      <span>NestJS &amp; Redis</span><i>•</i><span>Judge0 + RAG</span><i>•</i><span>App Store Connect</span>
+    </div>
+  </div>
+
+  <!-- ============ Doors ============ -->
+  <section id="works" class="doors" aria-labelledby="doorsTitle">
+    <div class="doors__tex" aria-hidden="true"></div>
+    <div class="doors__pin">
+    <div class="shell doors__wall">
+      <h2 class="sr-only" id="doorsTitle">My work, one door per discipline</h2>
+      <p class="paint" aria-hidden="true">Enter through a portal <br class="mbr">to inspect the craft</p>
+      <p class="doors__hint" aria-hidden="true">Swipe along the wall</p>
+      <div class="dinfo" id="dinfo" aria-live="polite"><h3 class="dinfo__h"></h3><p class="dinfo__t"></p><ul class="dinfo__p"></ul></div>
+      <p class="doors__dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></p>
+      <ul class="doors__row">
+        <!-- Portal 01: Midnight Navy Satin-Lacquer Townhouse Door (iOS & SwiftUI) -->
+        <li class="unit unit--arch unit--navy" style="--i:0;--door:#192A45;--door-dk:#111D31;--hw-hi:#F1F5F9;--hw-mid:#94A3B8;--hw-dk:#475569;--glow:148,187,233;--spill:148,187,233">
+          <button class="doorway" data-door="0" aria-label="Enter through the iOS &amp; SwiftUI portal">
+            <span class="casing"></span>
+            <span class="opening">
+              <span class="room"></span>
+              <span class="spill"></span>
+              <span class="door">
+                <span class="door__grain" aria-hidden="true"></span>
+                <span class="door__hinges" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="door__glazing door__glazing--6pane" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                <span class="plate"><small>Portal 01</small>iOS &amp; SwiftUI</span>
+                <span class="door__panels door__panels--twin" aria-hidden="true"><i></i><i></i></span>
+                <span class="handle"><span class="handle__lock"></span><span class="handle__rose"></span><span class="handle__lever"></span></span>
+                <span class="door__shade"></span>
+                <span class="leak"></span>
+              </span>
+              <span class="sill"></span>
+            </span>
+            <span class="pool"></span>
+          </button>
+        </li>
+
+        <!-- Portal 02: Heritage Forest-Green Frosted Atelier Door (Android & Flutter) -->
+        <li class="unit unit--arch unit--forest" style="--i:1;--door:#16382C;--door-dk:#0E261E;--hw-hi:#FEF3C7;--hw-mid:#D4A64A;--hw-dk:#7C581A;--glow:110,195,155;--spill:110,195,155">
+          <button class="doorway" data-door="1" aria-label="Enter through the Android &amp; Flutter portal">
+            <span class="casing"></span>
+            <span class="opening">
+              <span class="room"></span>
+              <span class="spill"></span>
+              <span class="door">
+                <span class="door__grain" aria-hidden="true"></span>
+                <span class="door__hinges" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="door__glazing door__glazing--reeded" aria-hidden="true"></span>
+                <span class="plate"><small>Portal 02</small>Android &amp; Flutter</span>
+                <span class="door__panels door__panels--duo" aria-hidden="true"><i></i><i></i></span>
+                <span class="handle"><span class="handle__lock"></span><span class="handle__rose"></span><span class="handle__lever"></span></span>
+                <span class="door__shade"></span>
+                <span class="leak"></span>
+              </span>
+              <span class="sill"></span>
+            </span>
+            <span class="pool"></span>
+          </button>
+        </li>
+
+        <!-- Portal 03: Hand-Rubbed Walnut 6-Panel Timber Door (Full-Stack & RAG) -->
+        <li class="unit unit--arch unit--walnut" style="--i:2;--door:#4E2A1B;--door-dk:#361C11;--hw-hi:#FDE68A;--hw-mid:#C8963E;--hw-dk:#6E4B14;--glow:232,182,118;--spill:232,182,118">
+          <button class="doorway" data-door="2" aria-label="Enter through the Full-Stack &amp; RAG portal">
+            <span class="casing"></span>
+            <span class="opening">
+              <span class="room"></span>
+              <span class="spill"></span>
+              <span class="door">
+                <span class="door__grain" aria-hidden="true"></span>
+                <span class="door__hinges" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="door__panels door__panels--top" aria-hidden="true"><i></i><i></i></span>
+                <span class="plate"><small>Portal 03</small>Full-Stack &amp; RAG</span>
+                <span class="door__panels door__panels--twin" aria-hidden="true"><i></i><i></i></span>
+                <span class="handle"><span class="handle__lock"></span><span class="handle__rose"></span><span class="handle__lever"></span></span>
+                <span class="door__shade"></span>
+                <span class="leak"></span>
+              </span>
+              <span class="sill"></span>
+            </span>
+            <span class="pool"></span>
+          </button>
+        </li>
+
+        <!-- Portal 04: Smoked Slate Ash Modern Timber-Glass Door (On-Device ML & AI) -->
+        <li class="unit unit--arch unit--slate" style="--i:3;--door:#252333;--door-dk:#181622;--hw-hi:#E2E8F0;--hw-mid:#94A3B8;--hw-dk:#475569;--glow:180,165,240;--spill:180,165,240">
+          <button class="doorway" data-door="3" aria-label="Enter through the On-Device ML portal">
+            <span class="casing"></span>
+            <span class="opening">
+              <span class="room"></span>
+              <span class="spill"></span>
+              <span class="door">
+                <span class="door__grain" aria-hidden="true"></span>
+                <span class="door__hinges" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="door__slit" aria-hidden="true"></span>
+                <span class="door__slats" aria-hidden="true"></span>
+                <span class="plate"><small>Portal 04</small>On-Device ML</span>
+                <span class="handle"><span class="handle__lock"></span><span class="handle__rose"></span><span class="handle__lever"></span></span>
+                <span class="door__shade"></span>
+                <span class="leak"></span>
+              </span>
+              <span class="sill"></span>
+            </span>
+            <span class="pool"></span>
+          </button>
+        </li>
+      </ul>
+    </div>
+    <div class="doors__floor" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ============ Enhanced Hirer Studio: App Store + GitHub Apps + Code Inspector ============ -->
+  <section id="showcase" class="showcase" aria-labelledby="showcaseTitle">
+    <div class="shell">
+      <div class="sc-head">
+        <div>
+          <p class="eyebrow">App Store Connect &amp; GitHub Repositories · Barani2504</p>
+          <h2 class="sc-title" id="showcaseTitle">Production Apps &amp; Open-Source Builds.</h2>
+          <p class="sc-sub">
+            Inspect the live iOS apps published to the Apple App Store alongside my native Android (Kotlin/Compose), Flutter, and distributed backend projects on GitHub. Switch iPhone/iPad frames, inspect full Store Sheets, and review code snippets.
+          </p>
+        </div>
+        <div class="sc-tabs" role="tablist" aria-label="Filter Featured App Store Apps">
+          <button type="button" class="sc-tab active" data-app="all"><span class="sc-tab-dot"></span> All App Store (3)</button>
+          <button type="button" class="sc-tab" data-app="renal">SIMATS Renal Calculi</button>
+          <button type="button" class="sc-tab" data-app="corecare">CoreCare</button>
+          <button type="button" class="sc-tab" data-app="hair">HairJourneyTracker</button>
+        </div>
+      </div>
+
+      <div class="sc-list">
+        <!-- App 01: SIMATS Renal Calculi -->
+        <article class="sc-unit" data-app-id="renal">
+          <div class="sc-unit__head">
+            <div class="sc-unit__id">
+              <div class="sc-icon"><img src="assets/renal-icon-appstore.png" alt="SIMATS Renal Calculi icon" loading="lazy"></div>
+              <div>
+                <span class="sc-kicker">iOS · On-Device YOLOv8 &amp; TensorFlow Lite</span>
+                <h3 class="sc-name">SIMATS Renal Calculi</h3>
+                <p class="sc-pub">
+                  <span>Saveetha Institute of Medical and Technical Sciences</span>
+                  <span class="sc-verified">✓ App Store Live</span>
+                </p>
+              </div>
+            </div>
+            <div class="sc-unit__actions">
+              <div class="sc-stats">
+                <div><span>Category</span><b>Medical</b></div>
+                <div><span>Size</span><b>52 MB</b></div>
+                <div><span>ML Engine</span><b>TFLite YOLOv8</b></div>
+                <div><span>Platform</span><b>iOS &amp; iPadOS</b></div>
+              </div>
+              <a href="https://github.com/Barani2504/Renal-Calculi" target="_blank" rel="noopener noreferrer" class="pill pill--outline"><span class="pill__in">GitHub ↗</span></a>
+              <button type="button" class="pill pill--outline open-sheet-btn" data-img="assets/appstore-renal-full.png" data-title="SIMATS Renal Calculi — Apple App Store Sheet" data-link="https://apps.apple.com/in/app/simats-renal-calculi/id6761052101">
+                <span class="pill__in">Store Sheet</span>
+              </button>
+              <a href="https://apps.apple.com/in/app/simats-renal-calculi/id6761052101" target="_blank" rel="noopener noreferrer" class="pill pill--dark pill--arrow">
+                <span class="pill__in">GET ↗
+                  <span class="pill__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="sc-unit__body">
+            <div class="sc-device-col">
+              <div class="sc-device-bar">
+                <div class="sc-mode-group" data-app="renal">
+                  <button type="button" class="sc-mode-btn active" data-mode="iphone">iPhone 15 Pro</button>
+                  <button type="button" class="sc-mode-btn" data-mode="ipad">iPad Air 13"</button>
+                </div>
+                <span class="sc-telemetry"><i></i> YOLOv8 TFLite · Swift NMS</span>
+              </div>
+              <div class="sc-stage" data-tilt-stage>
+                <div class="sc-chassis" id="renal-chassis">
+                  <div class="sc-viewport">
+                    <div class="sc-island" aria-hidden="true"></div>
+                    <img id="renal-active-screen" src="assets/renal-screen-1.png" alt="SIMATS Renal Calculi screenshot" class="sc-screen-img" loading="lazy">
+                  </div>
+                </div>
+              </div>
+              <p class="sc-caption" id="renal-caption">Screen 01 · Doctor &amp; Patient Portal Selection</p>
+              <div class="sc-thumbs" data-target="renal">
+                <button type="button" class="sc-thumb active" data-screen="assets/renal-screen-1.png" data-caption="Screen 01 · Doctor &amp; Patient Portal Selection"><img src="assets/renal-screen-1.png" alt="Renal 1" loading="lazy"><span>01</span></button>
+                <button type="button" class="sc-thumb" data-screen="assets/renal-screen-2.png" data-caption="Screen 02 · All Cases &amp; Patient Registry"><img src="assets/renal-screen-2.png" alt="Renal 2" loading="lazy"><span>02</span></button>
+                <button type="button" class="sc-thumb" data-screen="assets/renal-screen-3.png" data-caption="Screen 03 · In-Review Cases &amp; Stone Analytics"><img src="assets/renal-screen-3.png" alt="Renal 3" loading="lazy"><span>03</span></button>
+                <button type="button" class="sc-thumb" data-screen="assets/renal-screen-4.png" data-caption="Screen 04 · Radiologist Profile &amp; Credentials"><img src="assets/renal-screen-4.png" alt="Renal 4" loading="lazy"><span>04</span></button>
+                <button type="button" class="sc-thumb ipad-thumb" data-screen="assets/renal-ipad-1.png" data-caption="iPad Edition · Split-Screen CT Segmentation Studio"><img src="assets/renal-ipad-1.png" alt="Renal iPad" loading="lazy"><span>iPad</span></button>
+                <button type="button" class="sc-thumb sc-thumb--sheet open-sheet-btn" data-img="assets/appstore-renal-full.png" data-title="SIMATS Renal Calculi — Apple App Store Sheet" data-link="https://apps.apple.com/in/app/simats-renal-calculi/id6761052101">🔍<span>Sheet</span></button>
+              </div>
+            </div>
+
+            <div class="sc-info-col">
+              <h4>On-Device YOLOv8 TensorFlow Lite CT Kidney Stone Detection</h4>
+              <p>
+                Detects kidney stones in CT scans by running a YOLOv8 TensorFlow Lite model fully on-device—with tensor decoding, confidence thresholding, and Non-Maximum Suppression implemented in Swift, plus CT-image validation checks and separate patient/doctor flows over a PHP REST API.
+              </p>
+              <div class="sc-feats">
+                <div class="sc-feat"><span class="sc-feat-ico">⚡</span><div><b>Swift YOLOv8 + NMS</b><small>On-device tensor decoding, thresholding &amp; Non-Maximum Suppression</small></div></div>
+                <div class="sc-feat"><span class="sc-feat-ico">🔍</span><div><b>CT Input Validation</b><small>Aspect ratio &amp; grayscale verification rejects non-CT uploads</small></div></div>
+                <div class="sc-feat"><span class="sc-feat-ico">📐</span><div><b>Annotated Metrics</b><small>Outputs stone count, estimated size (mm), location &amp; annotated scan</small></div></div>
+                <div class="sc-feat"><span class="sc-feat-ico">📡</span><div><b>Online / Offline Flows</b><small>Separate patient &amp; doctor case review with NWPathMonitor status</small></div></div>
+              </div>
+              <div class="sc-tags">
+                <span>SwiftUI</span><span>TensorFlow Lite</span><span>YOLOv8</span><span>PhotosUI</span><span>Network (NWPathMonitor)</span><span>CocoaPods</span><span>PHP REST API</span>
+              </div>
+              <div class="sc-cta-row">
+                <button type="button" class="pill pill--light code-jump-btn" data-tab="renal"><span class="pill__in">Inspect RenalYOLOv8.swift ↓</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- App 02: CoreCare -->
+        <article class="sc-unit" data-app-id="corecare">
+          <div class="sc-unit__head">
+            <div class="sc-unit__id">
+              <div class="sc-icon"><img src="assets/corecare-icon-appstore.png" alt="CoreCare icon" loading="lazy"></div>
+              <div>
+                <span class="sc-kicker">iOS (SwiftUI) + Android (Kotlin/Compose) · Camera PPG</span>
+                <h3 class="sc-name">CoreCare — Cardiac &amp; Self-Monitoring</h3>
+                <p class="sc-pub">
+                  <span>Saveetha Institute of Medical and Technical Sciences</span>
+                  <span class="sc-verified">✓ App Store Live + Android Repo</span>
+                </p>
+              </div>
+            </div>
+            <div class="sc-unit__actions">
+              <div class="sc-stats">
+                <div><span>Category</span><b>Medical</b></div>
+                <div><span>Size</span><b>16 MB</b></div>
+                <div><span>PPG DSP</span><b>FIR + FFT</b></div>
+                <div><span>Backend</span><b>19 PHP APIs</b></div>
+              </div>
+              <a href="https://github.com/Barani2504/Corecare_iOS" target="_blank" rel="noopener noreferrer" class="pill pill--outline"><span class="pill__in">iOS GitHub ↗</span></a>
+              <a href="https://github.com/Barani2504/Corecare_android" target="_blank" rel="noopener noreferrer" class="pill pill--outline"><span class="pill__in">Android GitHub ↗</span></a>
+              <button type="button" class="pill pill--outline open-sheet-btn" data-img="assets/appstore-corecare-full.png" data-title="CoreCare — Apple App Store Sheet" data-link="https://apps.apple.com/in/app/corecare/id6753789920">
+                <span class="pill__in">Store Sheet</span>
+              </button>
+              <a href="https://apps.apple.com/in/app/corecare/id6753789920" target="_blank" rel="noopener noreferrer" class="pill pill--dark pill--arrow">
+                <span class="pill__in">GET ↗
+                  <span class="pill__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="sc-unit__body">
+            <div class="sc-device-col">
+              <div class="sc-device-bar">
+                <div class="sc-mode-group" data-app="corecare">
+                  <button type="button" class="sc-mode-btn active" data-mode="iphone">iPhone 15 Pro</button>
+                  <button type="button" class="sc-mode-btn" data-mode="ipad">iPad Pro 13"</button>
+                </div>
+                <span class="sc-telemetry"><i></i> Camera PPG · Live BPM / 5s</span>
+              </div>
+              <div class="sc-stage" data-tilt-stage>
+                <div class="sc-chassis" id="corecare-chassis">
+                  <div class="sc-viewport">
+                    <div class="sc-island" aria-hidden="true"></div>
+                    <img id="corecare-active-screen" src="assets/corecare-screen-1.png" alt="CoreCare screenshot" class="sc-screen-img" loading="lazy">
+                  </div>
+                </div>
+              </div>
+              <p class="sc-caption" id="corecare-caption">Screen 01 · Cardiac Analytics &amp; Live Vitals</p>
+              <div class="sc-thumbs" data-target="corecare">
+                <button type="button" class="sc-thumb active" data-screen="assets/corecare-screen-1.png" data-caption="Screen 01 · Cardiac Analytics &amp; Live Vitals"><img src="assets/corecare-screen-1.png" alt="CoreCare 1" loading="lazy"><span>01</span></button>
+                <button type="button" class="sc-thumb" data-screen="assets/corecare-screen-2.png" data-caption="Screen 02 · Export Health Data &amp; PDF Reports"><img src="assets/corecare-screen-2.png" alt="CoreCare 2" loading="lazy"><span>02</span></button>
+                <button type="button" class="sc-thumb" data-screen="assets/corecare-screen-3.png" data-caption="Screen 03 · Self Monitoring &amp; Biometric Portal"><img src="assets/corecare-screen-3.png" alt="CoreCare 3" loading="lazy"><span>03</span></button>
+                <button type="button" class="sc-thumb" data-screen="assets/corecare-screen-4.png" data-caption="Screen 04 · Medical Data Security &amp; Sync"><img src="assets/corecare-screen-4.png" alt="CoreCare 4" loading="lazy"><span>04</span></button>
+                <button type="button" class="sc-thumb ipad-thumb" data-screen="assets/corecare-ipad-1.png" data-caption="iPad Edition · Clinical Multi-Vital Dashboard"><img src="assets/corecare-ipad-1.png" alt="CoreCare iPad" loading="lazy"><span>iPad</span></button>
+                <button type="button" class="sc-thumb sc-thumb--sheet open-sheet-btn" data-img="assets/appstore-corecare-full.png" data-title="CoreCare — Apple App Store Sheet" data-link="https://apps.apple.com/in/app/corecare/id6753789920">🔍<span>Sheet</span></button>
+              </div>
+            </div>
+
+            <div class="sc-info-col">
+              <h4>Camera PPG Heart-Rate DSP, Vitals Dashboards &amp; Multi-Page PDF Export</h4>
+              <p>
+                Built across both native iOS (SwiftUI, AVFoundation, Swift Charts, PDFKit) and Android (Kotlin, Jetpack Compose, CameraX, Retrofit/OkHttp across 19 PHP endpoints). Measures heart rate from the phone camera and torch using red-channel extraction, FIR band-pass filtering, Savitzky–Golay smoothing, adaptive peak detection, and FFT analysis.
+              </p>
+              <div class="sc-feats">
+                <div class="sc-feat"><span class="sc-feat-ico">💓</span><div><b>Camera + Torch PPG</b><small>AVFoundation (iOS) &amp; CameraX (Android) live BPM updates every 5s</small></div></div>
+                <div class="sc-feat"><span class="sc-feat-ico">📊</span><div><b>Vitals &amp; Guided Breathing</b><small>Tracks BP, blood sugar, weight/BMI, mood &amp; stress/risk alerts</small></div></div>
+                <div class="sc-feat"><span class="sc-feat-ico">📄</span><div><b>Multi-Page A4 PDF</b><small>PDFKit (iOS) &amp; PdfDocument/FileProvider (Android) trend export</small></div></div>
+                <div class="sc-feat"><span class="sc-feat-ico">🔄</span><div><b>19 PHP/MySQL Endpoints</b><small>Async/await URLSession &amp; Retrofit client with DataStore/AppStorage</small></div></div>
+              </div>
+              <div class="sc-tags">
+                <span>SwiftUI</span><span>AVFoundation</span><span>Swift Charts</span><span>PDFKit</span><span>Kotlin &amp; Compose</span><span>CameraX PPG</span><span>PHP/MySQL</span>
+              </div>
+              <div class="sc-cta-row">
+                <button type="button" class="pill pill--light code-jump-btn" data-tab="ppg"><span class="pill__in">Inspect CameraXPPG.kt ↓</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- App 03: HairJourneyTracker -->
+        <article class="sc-unit" data-app-id="hair">
+          <div class="sc-unit__head">
+            <div class="sc-unit__id">
+              <div class="sc-icon"><img src="assets/hair-icon-appstore.png" alt="HairJourneyTracker icon" loading="lazy"></div>
+              <div>
+                <span class="sc-kicker">iOS · SwiftUI MVVM · Patient &amp; Doctor Workflows</span>
+                <h3 class="sc-name">Hair Journey Tracker</h3>
+                <p class="sc-pub">
+                  <span>Saveetha Institute of Medical and Technical Sciences</span>
+                  <span class="sc-verified">✓ App Store Live</span>
+                </p>
+              </div>
+            </div>
+            <div class="sc-unit__actions">
+              <div class="sc-stats">
+                <div><span>Quiz</span><b>13 Questions</b></div>
+                <div><span>Size</span><b>12.9 MB</b></div>
+                <div><span>Views</span><b>4 Scalp Angles</b></div>
+                <div><span>Arch</span><b>SwiftUI MVVM</b></div>
+              </div>
+              <a href="https://github.com/Barani2504/Hair-journey-tracker" target="_blank" rel="noopener noreferrer" class="pill pill--outline"><span class="pill__in">GitHub ↗</span></a>
+              <button type="button" class="pill pill--outline open-sheet-btn" data-img="assets/appstore-hair-full.png" data-title="HairJourneyTracker — Apple App Store Sheet" data-link="https://apps.apple.com/in/app/hairjourneytracker/id6760697820">
+                <span class="pill__in">Store Sheet</span>
+              </button>
+              <a href="https://apps.apple.com/in/app/hairjourneytracker/id6760697820" target="_blank" rel="noopener noreferrer" class="pill pill--dark pill--arrow">
+                <span class="pill__in">GET ↗
+                  <span class="pill__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="sc-unit__body">
+            <div class="sc-device-col">
+              <div class="sc-device-bar">
+                <div class="sc-mode-group" data-app="hair">
+                  <button type="button" class="sc-mode-btn active" data-mode="iphone">iPhone 15 Pro</button>
+                  <button type="button" class="sc-mode-btn" data-mode="ipad">iPad Air 13"</button>
+                </div>
+                <span class="sc-telemetry"><i></i> Baseline ↔ 6M Slider</span>
+              </div>
+              <div class="sc-stage" data-tilt-stage>
+                <div class="sc-chassis" id="hair-chassis">
+                  <div class="sc-viewport">
+                    <div class="sc-island" aria-hidden="true"></div>
+                    <img id="hair-active-screen" src="assets/hair-screen-1.png" alt="HairJourneyTracker screenshot" class="sc-screen-img" loading="lazy">
+                  </div>
+                </div>
+              </div>
+              <p class="sc-caption" id="hair-caption">Screen 01 · Daily Routine &amp; Weekly Momentum</p>
+              <div class="sc-thumbs" data-target="hair">
+                <button type="button" class="sc-thumb active" data-screen="assets/hair-screen-1.png" data-caption="Screen 01 · Daily Routine &amp; Weekly Momentum"><img src="assets/hair-screen-1.png" alt="Hair 1" loading="lazy"><span>01</span></button>
+                <button type="button" class="sc-thumb" data-screen="assets/hair-screen-2.png" data-caption="Screen 02 · 24/7 On-Device Assistant &amp; Guidance"><img src="assets/hair-screen-2.png" alt="Hair 2" loading="lazy"><span>02</span></button>
+                <button type="button" class="sc-thumb" data-screen="assets/hair-screen-3.png" data-caption="Screen 03 · Serum &amp; Habit Monthly Calendar"><img src="assets/hair-screen-3.png" alt="Hair 3" loading="lazy"><span>03</span></button>
+                <button type="button" class="sc-thumb" data-screen="assets/hair-screen-4.png" data-caption="Screen 04 · 13-Question Scalp Diagnostic Intake"><img src="assets/hair-screen-4.png" alt="Hair 4" loading="lazy"><span>04</span></button>
+                <button type="button" class="sc-thumb" data-screen="assets/hair-screen-5.png" data-caption="Screen 05 · Doctor Consultation Workspace"><img src="assets/hair-screen-5.png" alt="Hair 5" loading="lazy"><span>05</span></button>
+                <button type="button" class="sc-thumb ipad-thumb" data-screen="assets/hair-ipad-1.png" data-caption="iPad Edition · Size-Class Adaptive Matrix"><img src="assets/hair-ipad-1.png" alt="Hair iPad" loading="lazy"><span>iPad</span></button>
+                <button type="button" class="sc-thumb sc-thumb--sheet open-sheet-btn" data-img="assets/appstore-hair-full.png" data-title="HairJourneyTracker — Apple App Store Sheet" data-link="https://apps.apple.com/in/app/hairjourneytracker/id6760697820">🔍<span>Sheet</span></button>
+              </div>
+            </div>
+
+            <div class="sc-info-col">
+              <h4>Dual Patient–Doctor Hair Care Platform with Custom Draggable Comparison Slider</h4>
+              <p>
+                Engineered with SwiftUI MVVM, UserNotifications, PhotosUI, URLSession, and PHP/MySQL. Features a 13-question analysis quiz &amp; report, camera/photo uploads across four scalp views, baseline vs 3-month vs 6-month draggable slider comparisons, and full doctor consultation workflows.
+              </p>
+              <div class="sc-feats">
+                <div class="sc-feat"><span class="sc-feat-ico">📸</span><div><b>4 Scalp Views + Slider</b><small>Custom draggable baseline vs 3-month vs 6-month comparison</small></div></div>
+                <div class="sc-feat"><span class="sc-feat-ico">👨‍⚕️</span><div><b>Doctor Workflows</b><small>Patient list, image/quiz review with remarks, slots &amp; prescriptions</small></div></div>
+                <div class="sc-feat"><span class="sc-feat-ico">🔔</span><div><b>Smart Notifications</b><small>Appointment alerts &amp; recurring serum-reminder schedules</small></div></div>
+                <div class="sc-feat"><span class="sc-feat-ico">📱</span><div><b>Adaptive Layouts</b><small>Persistent login sessions &amp; iPhone/iPad size-class ergonomics</small></div></div>
+              </div>
+              <div class="sc-tags">
+                <span>SwiftUI</span><span>MVVM</span><span>UserNotifications</span><span>PhotosUI</span><span>URLSession</span><span>PHP/MySQL</span>
+              </div>
+              <div class="sc-cta-row">
+                <button type="button" class="pill pill--light code-jump-btn" data-tab="hair"><span class="pill__in">Inspect HairSlider.swift ↓</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Android, Flutter, Web Frontend & Backend Flagship Cards (Mac-Frame Preview Style) -->
+      <div class="sc-gh-head">
+        <div>
+          <p class="eyebrow">Android, iOS &amp; Web Frontend / Backend · github.com/Barani2504</p>
+          <h3 class="sc-gh-title">Android, Cross-Platform &amp; Full-Stack Builds</h3>
+        </div>
+        <div class="sc-tabs" role="tablist" aria-label="Filter GitHub Builds">
+          <button type="button" class="sc-gh-tab active" data-gh="all">All (5)</button>
+          <button type="button" class="sc-gh-tab" data-gh="android">Android</button>
+          <button type="button" class="sc-gh-tab" data-gh="flutter">Flutter</button>
+          <button type="button" class="sc-gh-tab" data-gh="web">Web &amp; Backend</button>
+        </div>
+      </div>
+
+      <div class="sc-arch-list">
+        <!-- 01: AshCrypt (Codeingo Android + Backend) -->
+        <article class="sc-arch-card" data-gh-cat="android" data-reveal>
+          <div class="sc-arch-info">
+            <div class="sc-arch-top">
+              <span class="sc-arch-ico" style="background:#2e1d27;">🔐</span>
+              <span class="sc-kicker">01 / 05 · ANDROID (app/) + SPRING BOOT (backend/)</span>
+              <span class="app-store-pill app-store-pill--web">Android Repo</span>
+            </div>
+            <h4>AshCrypt (Codeingo) — Gamified CNS Learning App</h4>
+            <p class="sc-arch-sub">Kotlin · Jetpack Compose (Material 3) · Hilt · Room · WorkManager · Tink AES-256-GCM</p>
+            <p class="sc-arch-desc">
+              Duolingo-style Cryptography &amp; Network Security Android app with 290+ Kotlin source files, an 11-chapter curriculum, 35 interactive cipher arenas, visualizers (AES, DES, RSA, DH, ECC, TLS 1.3, Kerberos), offline-first Room + WorkManager outbox, Lottie + spring physics, 30 unit-test files, and Macrobenchmark.
+            </p>
+            <div class="sc-tags"><span>Kotlin</span><span>Jetpack Compose</span><span>Hilt &amp; Room</span><span>WorkManager</span><span>Tink AES-256-GCM</span><span>Macrobenchmark</span></div>
+            <div class="sc-arch-actions">
+              <a href="https://github.com/Barani2504/Code_in_go_android" target="_blank" rel="noopener noreferrer" class="pill pill--dark"><span class="pill__in">View Repo on GitHub ↗</span></a>
+              <span class="sc-arch-note">290+ Kotlin Files · 30 Unit Tests · R8 Minified</span>
+            </div>
+          </div>
+          <div class="sc-arch-stage">
+            <div class="mac-frame mac-frame--web">
+              <div class="mac-frame__body">
+                <div class="mac-frame__topbar">
+                  <div class="mac-frame__dots"><span class="m-dot red"></span><span class="m-dot yellow"></span><span class="m-dot green"></span></div>
+                  <div class="mac-frame__urlbar"><span>github.com/Barani2504/Code_in_go_android</span></div>
+                  <span class="mac-frame__badge mac-frame__badge--live"><span class="live-dot"></span> ARCHITECTURE</span>
+                </div>
+                <div class="mac-frame__screen mac-frame__screen--web" style="background:#0d1117;display:block;">
+                  <div style="padding:22px;color:#E8E4E0;font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:1.6;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+                      <span style="color:#4ade80;font-weight:700;">● ASHCRYPT ANDROID (app/)</span>
+                      <span style="opacity:.65;">290+ .kt · 30 Tests</span>
+                    </div>
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;">
+                      <div style="background:rgba(255,255,255,.06);padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.1);">
+                        <div style="font-size:10px;opacity:.6;">CURRICULUM</div>
+                        <div style="font-size:15px;font-weight:700;color:#fde047;">11 Ch · 35 Arenas</div>
+                      </div>
+                      <div style="background:rgba(255,255,255,.06);padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.1);">
+                        <div style="font-size:10px;opacity:.6;">OFFLINE + VAULT</div>
+                        <div style="font-size:15px;font-weight:700;color:#93c5fd;">Room + Tink AES</div>
+                      </div>
+                    </div>
+                    <div style="background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.3);padding:10px 12px;border-radius:10px;color:#bbf7d0;">
+                      WorkManager sync outbox ↔ backend/ Spring Boot REST API
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02: CoreCare Android -->
+        <article class="sc-arch-card" data-gh-cat="android" data-reveal>
+          <div class="sc-arch-info">
+            <div class="sc-arch-top">
+              <span class="sc-arch-ico" style="background:#122b23;">💓</span>
+              <span class="sc-kicker">02 / 05 · ANDROID (app/) · CAMERAX PPG</span>
+              <span class="app-store-pill app-store-pill--web">Android Repo</span>
+            </div>
+            <h4>CoreCare (Android) — CameraX PPG Health Monitor</h4>
+            <p class="sc-arch-sub">Kotlin · Jetpack Compose (Material 3) · CameraX · Retrofit/OkHttp · DataStore · PdfDocument</p>
+            <p class="sc-arch-desc">
+              Android companion built with Navigation Compose and a Retrofit/OkHttp client for 19 PHP REST endpoints. Measures live BPM every 5 seconds via CameraX red-channel extraction, FIR band-pass filtering, Savitzky–Golay smoothing, adaptive peak detection, and FFT analysis, with Canvas trend charts and A4 PDF export.
+            </p>
+            <div class="sc-tags"><span>Kotlin</span><span>Jetpack Compose</span><span>CameraX PPG</span><span>FIR + FFT</span><span>19 PHP APIs</span><span>PdfDocument</span></div>
+            <div class="sc-arch-actions">
+              <a href="https://github.com/Barani2504/Corecare_android" target="_blank" rel="noopener noreferrer" class="pill pill--dark"><span class="pill__in">View Repo on GitHub ↗</span></a>
+              <span class="sc-arch-note">Live BPM / 5s · Custom Canvas Charts · A4 PDF</span>
+            </div>
+          </div>
+          <div class="sc-arch-stage">
+            <div class="mac-frame mac-frame--web">
+              <div class="mac-frame__body">
+                <div class="mac-frame__topbar">
+                  <div class="mac-frame__dots"><span class="m-dot red"></span><span class="m-dot yellow"></span><span class="m-dot green"></span></div>
+                  <div class="mac-frame__urlbar"><span>github.com/Barani2504/Corecare_android</span></div>
+                  <span class="mac-frame__badge mac-frame__badge--live"><span class="live-dot"></span> ARCHITECTURE</span>
+                </div>
+                <div class="mac-frame__screen mac-frame__screen--web" style="background:#0d1117;display:block;">
+                  <div style="padding:22px;color:#E8E4E0;font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:1.6;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+                      <span style="color:#4ade80;font-weight:700;">● CAMERAX PPG PIPELINE</span>
+                      <span style="opacity:.65;">5s Live BPM · 30fps</span>
+                    </div>
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;">
+                      <div style="background:rgba(255,255,255,.06);padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.1);">
+                        <div style="font-size:10px;opacity:.6;">SIGNAL DSP</div>
+                        <div style="font-size:15px;font-weight:700;color:#fde047;">FIR + Savitzky–Golay</div>
+                      </div>
+                      <div style="background:rgba(255,255,255,.06);padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.1);">
+                        <div style="font-size:10px;opacity:.6;">SYNC &amp; EXPORT</div>
+                        <div style="font-size:15px;font-weight:700;color:#93c5fd;">19 PHP APIs + PDF</div>
+                      </div>
+                    </div>
+                    <div style="background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.3);padding:10px 12px;border-radius:10px;color:#bbf7d0;">
+                      Red-channel FFT peak detection + DataStore Flow session persistence
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03: CodeGoAI (Web Frontend + NestJS Backend) -->
+        <article class="sc-arch-card" data-gh-cat="web" data-reveal>
+          <div class="sc-arch-info">
+            <div class="sc-arch-top">
+              <span class="sc-arch-ico" style="background:#121820;">⚡</span>
+              <span class="sc-kicker">03 / 05 · WEB FRONTEND (codego-platform/) + BACKEND (backend/)</span>
+              <span class="app-store-pill app-store-pill--web">Full-Stack</span>
+            </div>
+            <h4>CodeGoAI — Load-Balanced Judge0 &amp; RAG</h4>
+            <p class="sc-arch-sub">Vite/React (codego-platform/) · NestJS (backend/) · NGINX · Redis · Postgres · Judge0</p>
+            <p class="sc-arch-desc">
+              Multi-language code execution platform with a React/Vite/Electron frontend (<code>codego-platform/</code>) and NestJS backend (<code>backend/</code>), load-balanced via NGINX across 4× API servers, 4× workers, Postgres, Redis caching, Judge0 sandboxes, and a RAG-based code assistant.
+            </p>
+            <div class="sc-tags"><span>React &amp; Vite</span><span>NestJS</span><span>NGINX</span><span>Redis</span><span>Judge0</span><span>RAG AI</span></div>
+            <div class="sc-arch-actions">
+              <a href="https://github.com/Barani2504/Codego_Compiler" target="_blank" rel="noopener noreferrer" class="pill pill--dark"><span class="pill__in">View Repo on GitHub ↗</span></a>
+              <span class="sc-arch-note">Full Docker Cluster · NGINX + Redis + Judge0</span>
+            </div>
+          </div>
+          <div class="sc-arch-stage">
+            <div class="mac-frame mac-frame--web">
+              <div class="mac-frame__body">
+                <div class="mac-frame__topbar">
+                  <div class="mac-frame__dots"><span class="m-dot red"></span><span class="m-dot yellow"></span><span class="m-dot green"></span></div>
+                  <div class="mac-frame__urlbar"><span>github.com/Barani2504/Codego_Compiler</span></div>
+                  <span class="mac-frame__badge mac-frame__badge--live"><span class="live-dot"></span> ARCHITECTURE</span>
+                </div>
+                <div class="mac-frame__screen mac-frame__screen--web" style="background:#0d1117;display:block;">
+                  <div style="padding:22px;color:#E8E4E0;font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:1.6;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+                      <span style="color:#4ade80;font-weight:700;">● CODEGOAI CLUSTER</span>
+                      <span style="opacity:.65;">NGINX + 4× API + 4× Workers</span>
+                    </div>
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;">
+                      <div style="background:rgba(255,255,255,.06);padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.1);">
+                        <div style="font-size:10px;opacity:.6;">CACHE &amp; DB</div>
+                        <div style="font-size:15px;font-weight:700;color:#fde047;">Redis + Postgres</div>
+                      </div>
+                      <div style="background:rgba(255,255,255,.06);padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.1);">
+                        <div style="font-size:10px;opacity:.6;">SANDBOX</div>
+                        <div style="font-size:15px;font-weight:700;color:#93c5fd;">Judge0 Multi-Lang</div>
+                      </div>
+                    </div>
+                    <div style="background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.3);padding:10px 12px;border-radius:10px;color:#bbf7d0;">
+                      codego-platform/ + backend/ NestJS + RAG Assistant
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04: VoxBuds (Flutter Android/iOS + Web Prototype) -->
+        <article class="sc-arch-card" data-gh-cat="flutter" data-reveal>
+          <div class="sc-arch-info">
+            <div class="sc-arch-top">
+              <span class="sc-arch-ico" style="background:#1d2735;">🎧</span>
+              <span class="sc-kicker">04 / 05 · FLUTTER (android/ + ios/) + WEB (src/)</span>
+              <span class="app-store-pill app-store-pill--web">Cross-Platform</span>
+            </div>
+            <h4>VoxBuds — Flutter Mobile &amp; Web Prototype</h4>
+            <p class="sc-arch-sub">Flutter (Dart · android/ &amp; ios/) · TypeScript + Vite Web Frontend (voxbuds_proto)</p>
+            <p class="sc-arch-desc">
+              Cross-platform Flutter mobile application with native Android and iOS runners, multi-locale <code>l10n</code> support, and Dart test suites—paired with the <code>voxbuds_proto</code> TypeScript/Vite web frontend prototype.
+            </p>
+            <div class="sc-tags"><span>Flutter</span><span>Dart</span><span>Android &amp; iOS</span><span>TypeScript</span><span>Vite</span><span>l10n</span></div>
+            <div class="sc-arch-actions">
+              <a href="https://github.com/Barani2504/voxbuds_flutter" target="_blank" rel="noopener noreferrer" class="pill pill--dark"><span class="pill__in">Flutter Repo ↗</span></a>
+              <a href="https://github.com/Barani2504/voxbuds_proto" target="_blank" rel="noopener noreferrer" class="pill pill--outline"><span class="pill__in">Web Repo ↗</span></a>
+            </div>
+          </div>
+          <div class="sc-arch-stage">
+            <div class="mac-frame mac-frame--web">
+              <div class="mac-frame__body">
+                <div class="mac-frame__topbar">
+                  <div class="mac-frame__dots"><span class="m-dot red"></span><span class="m-dot yellow"></span><span class="m-dot green"></span></div>
+                  <div class="mac-frame__urlbar"><span>github.com/Barani2504/voxbuds_flutter</span></div>
+                  <span class="mac-frame__badge mac-frame__badge--live"><span class="live-dot"></span> ARCHITECTURE</span>
+                </div>
+                <div class="mac-frame__screen mac-frame__screen--web" style="background:#0d1117;display:block;">
+                  <div style="padding:22px;color:#E8E4E0;font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:1.6;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+                      <span style="color:#4ade80;font-weight:700;">● VOXBUDS MULTI-TARGET</span>
+                      <span style="opacity:.65;">Dart 3.14 + Vite</span>
+                    </div>
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;">
+                      <div style="background:rgba(255,255,255,.06);padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.1);">
+                        <div style="font-size:10px;opacity:.6;">MOBILE TARGETS</div>
+                        <div style="font-size:15px;font-weight:700;color:#fde047;">android/ + ios/</div>
+                      </div>
+                      <div style="background:rgba(255,255,255,.06);padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.1);">
+                        <div style="font-size:10px;opacity:.6;">WEB FRONTEND</div>
+                        <div style="font-size:15px;font-weight:700;color:#93c5fd;">TypeScript + Vite</div>
+                      </div>
+                    </div>
+                    <div style="background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.3);padding:10px 12px;border-radius:10px;color:#bbf7d0;">
+                      lib/ + packages/ + l10n.yaml + dart_test.yaml
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 05: NOVA (skiba — nova-assistant Web Frontend + nova-backend Python Backend) -->
+        <article class="sc-arch-card" data-gh-cat="web" data-reveal>
+          <div class="sc-arch-info">
+            <div class="sc-arch-top">
+              <span class="sc-arch-ico" style="background:#251e2c;">🎙️</span>
+              <span class="sc-kicker">05 / 05 · WEB FRONTEND (nova-assistant/) + BACKEND (nova-backend/)</span>
+              <span class="app-store-pill app-store-pill--web">AI Web + API</span>
+            </div>
+            <h4>NOVA (`skiba`) — Voice AI Assistant &amp; Backend</h4>
+            <p class="sc-arch-sub">React + TypeScript + Vite (nova-assistant/) · Python + Docker + Render (nova-backend/)</p>
+            <p class="sc-arch-desc">
+              Full-stack voice-driven AI assistant combining a React/TypeScript/Vite frontend (<code>nova-assistant/</code>) with a Dockerized Python backend service (<code>nova-backend/</code>) for multi-modal reasoning and real-time voice interaction.
+            </p>
+            <div class="sc-tags"><span>TypeScript</span><span>React &amp; Vite</span><span>Python Backend</span><span>Docker</span></div>
+            <div class="sc-arch-actions">
+              <a href="https://github.com/Barani2504/skiba" target="_blank" rel="noopener noreferrer" class="pill pill--dark"><span class="pill__in">View Repo on GitHub ↗</span></a>
+              <span class="sc-arch-note">nova-assistant/ Frontend + nova-backend/ API</span>
+            </div>
+          </div>
+          <div class="sc-arch-stage">
+            <div class="mac-frame mac-frame--web">
+              <div class="mac-frame__body">
+                <div class="mac-frame__topbar">
+                  <div class="mac-frame__dots"><span class="m-dot red"></span><span class="m-dot yellow"></span><span class="m-dot green"></span></div>
+                  <div class="mac-frame__urlbar"><span>github.com/Barani2504/skiba</span></div>
+                  <span class="mac-frame__badge mac-frame__badge--live"><span class="live-dot"></span> ARCHITECTURE</span>
+                </div>
+                <div class="mac-frame__screen mac-frame__screen--web" style="background:#0d1117;display:block;">
+                  <div style="padding:22px;color:#E8E4E0;font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:1.6;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+                      <span style="color:#4ade80;font-weight:700;">● NOVA FULL-STACK</span>
+                      <span style="opacity:.65;">Vite TS + Python API</span>
+                    </div>
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;">
+                      <div style="background:rgba(255,255,255,.06);padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.1);">
+                        <div style="font-size:10px;opacity:.6;">FRONTEND</div>
+                        <div style="font-size:15px;font-weight:700;color:#fde047;">nova-assistant/</div>
+                      </div>
+                      <div style="background:rgba(255,255,255,.06);padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.1);">
+                        <div style="font-size:10px;opacity:.6;">BACKEND</div>
+                        <div style="font-size:15px;font-weight:700;color:#93c5fd;">nova-backend/</div>
+                      </div>
+                    </div>
+                    <div style="background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.3);padding:10px 12px;border-radius:10px;color:#bbf7d0;">
+                      Dockerfile + render.yaml + Vite TypeScript client
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Hirer Proof Grid: Code Inspector + Technical Matrix -->
+      <div class="sc-proof" id="code">
+        <div class="sc-code">
+          <div class="sc-code__top">
+            <div class="sc-code__dots" aria-hidden="true"><span class="m-dot red"></span><span class="m-dot yellow"></span><span class="m-dot green"></span></div>
+            <div class="sc-code__tabs">
+              <button type="button" class="sc-code__tab active" data-tab="renal">RenalYOLOv8.swift</button>
+              <button type="button" class="sc-code__tab" data-tab="ppg">CameraXPPG.kt</button>
+              <button type="button" class="sc-code__tab" data-tab="ashcrypt">AshCryptSync.kt</button>
+              <button type="button" class="sc-code__tab" data-tab="hair">HairSlider.swift</button>
+            </div>
+            <button type="button" class="sc-code__copy" id="copyCodeBtn">Copy Code</button>
+          </div>
+          <div class="sc-code__body" id="codeBody">
+<pre><code><span class="c-comm">// SIMATS Renal Calculi — On-Device YOLOv8 TensorFlow Lite + Swift NMS</span>
+<span class="c-kw">import</span> <span class="c-type">TensorFlowLite</span>
+<span class="c-kw">import</span> <span class="c-type">UIKit</span>
+
+<span class="c-kw">final class</span> <span class="c-type">RenalYOLODetector</span> {
+    <span class="c-kw">private let</span> interpreter: <span class="c-type">Interpreter</span>
+    <span class="c-kw">private let</span> confThreshold: <span class="c-type">Float</span> = 0.45
+
+    <span class="c-kw">func</span> <span class="c-func">detectCalculi</span>(in ctImage: <span class="c-type">UIImage</span>) <span class="c-kw">throws</span> -> [<span class="c-type">StoneDetection</span>] {
+        <span class="c-kw">guard</span> isValidCTScan(ctImage) <span class="c-kw">else</span> { <span class="c-kw">throw</span> <span class="c-type">ScanError</span>.invalidModality }
+        <span class="c-kw">let</span> inputTensor = <span class="c-kw">try</span> preprocessPixelBuffer(ctImage, size: 640)
+        <span class="c-kw">try</span> interpreter.copy(inputTensor, toInputAt: 0)
+        <span class="c-kw">try</span> interpreter.invoke()
+        <span class="c-kw">let</span> output = <span class="c-kw">try</span> interpreter.output(at: 0)
+        <span class="c-kw">let</span> candidates = decodeYOLOTensor(output.data, threshold: confThreshold)
+        <span class="c-kw">return</span> nonMaxSuppression(candidates, iouThreshold: 0.45)
+    }
+}</code></pre>
+          </div>
+        </div>
+
+        <div class="sc-bento">
+          <div class="sc-bento-card" id="skillMeters">
+            <h3>Mobile &amp; Full-Stack Depth</h3>
+            <div class="sc-skill-row">
+              <div class="sc-skill-lbl"><span>iOS: Swift, SwiftUI, UIKit, Combine, async/await</span><span>95%</span></div>
+              <div class="sc-skill-track"><div class="sc-skill-fill" data-w="95%"></div></div>
+            </div>
+            <div class="sc-skill-row">
+              <div class="sc-skill-lbl"><span>Android: Kotlin, Jetpack Compose, Hilt, Room, CameraX</span><span>93%</span></div>
+              <div class="sc-skill-track"><div class="sc-skill-fill" data-w="93%"></div></div>
+            </div>
+            <div class="sc-skill-row">
+              <div class="sc-skill-lbl"><span>Cross-Platform: Flutter (Dart) &amp; React Native</span><span>86%</span></div>
+              <div class="sc-skill-track"><div class="sc-skill-fill" data-w="86%"></div></div>
+            </div>
+            <div class="sc-skill-row">
+              <div class="sc-skill-lbl"><span>On-Device ML &amp; DSP: TFLite YOLOv8, Core ML, PPG FFT</span><span>90%</span></div>
+              <div class="sc-skill-track"><div class="sc-skill-fill" data-w="90%"></div></div>
+            </div>
+            <div class="sc-skill-row">
+              <div class="sc-skill-lbl"><span>Backend &amp; Release: TestFlight, PHP/MySQL, NestJS, Redis</span><span>92%</span></div>
+              <div class="sc-skill-track"><div class="sc-skill-fill" data-w="92%"></div></div>
+            </div>
+          </div>
+
+          <div class="sc-bento-card">
+            <h3>Hirer Quick Facts</h3>
+            <div class="sc-cred-grid">
+              <div class="sc-cred"><b>B.E. CSE (2022–2026)</b><small>Completed at SIMATS Engineering · CGPA 8.0</small></div>
+              <div class="sc-cred"><b>Nov 17, 2025 – Present</b><small>iOS &amp; Android App Dev Intern (Sole Experience)</small></div>
+              <div class="sc-cred"><b>100+ Teams Mentored</b><small>Reviewed iOS, Android, Flutter &amp; RN builds</small></div>
+              <div class="sc-cred"><b>App Store &amp; Play Ready</b><small>TestFlight, App Store Connect, R8 &amp; Macrobenchmark</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ About / Story (Verified Experience & Education Only) ============ -->
+  <section id="about" class="story" aria-labelledby="storyTitle" style="--n:3">
+    <div class="story__amb" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="story__track">
+      <div class="story__pin">
+        <div class="shell story__stage">
+          <div class="story__clock">
+            <canvas class="story__bg" aria-hidden="true"></canvas>
+            <p class="eyebrow">Experience &amp; Education</p>
+            <h2 class="story__h" id="storyTitle">My verified journey.</h2>
+            <div class="story__yr" aria-hidden="true"><span class="dg"><span class="dg__c" style="--d:2"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span><span class="dg"><span class="dg__c" style="--d:0"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span><span class="dg"><span class="dg__c" style="--d:2"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span><span class="dg"><span class="dg__c" style="--d:5"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span></div>
+            <p class="story__when" aria-hidden="true">Nov 17, 2025 — Present</p>
+            <div class="story__meter" aria-hidden="true">
+              <svg aria-hidden="true" focusable="false" class="story__rw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 7v5l3 2"/></svg>
+              <span class="story__count">01</span><span class="story__of">/ 03</span>
+              <i class="story__bar"><b></b></i>
+            </div>
+          </div>
+          <div class="story__line">
+            <span class="story__rail" aria-hidden="true"></span><span class="story__ttrack" aria-hidden="true"><span class="story__tail"></span></span><span class="story__dtrack" aria-hidden="true"><span class="story__dot"></span></span>
+            <ol class="story__list">
+              <li class="ch ch--now" data-y="2025" data-when="Nov 17, 2025 — Present (Internship)">
+                <p class="ch__date">Nov 17, 2025 — Present · Work Experience</p>
+                <h3 class="ch__t">iOS &amp; Android App Developer Intern</h3>
+                <p class="ch__org">SIMATS Engineering · Chennai</p>
+                <ul class="ch__b">
+                  <li>Developed &amp; deployed 3+ healthcare iOS apps (CoreCare, SIMATS Renal Calculi, Hair Journey Tracker) in Swift &amp; SwiftUI (MVVM) with REST APIs, on-device YOLOv8 TFLite inference, and TestFlight / App Store Connect releases.</li>
+                  <li>Built and supported native Android applications in Kotlin &amp; Jetpack Compose, and optimized PHP/MySQL queries and API latency powering mobile clients.</li>
+                  <li>Mentored and code-reviewed 100+ final-year students across iOS, Android, Flutter, React Native, and web projects.</li>
+                </ul>
+              </li>
+              <li class="ch" data-y="2026" data-when="2022 — 2026 (B.E. Completed)">
+                <p class="ch__date">2022 — 2026 · Completed Degree</p>
+                <h3 class="ch__t">B.E. Computer Science &amp; Engineering</h3>
+                <p class="ch__org">SIMATS Engineering · CGPA: 8.0</p>
+                <ul class="ch__b">
+                  <li>Completed four-year Bachelor of Engineering degree (2022–2026) with coursework in Mobile Application Development, Internet Programming, DevOps, AI/ML, and DBMS.</li>
+                  <li>Fluent in Tamil (Native), Telugu (Native), and English (Professional Working Proficiency).</li>
+                </ul>
+              </li>
+              <li class="ch" data-y="2026" data-when="Open-Source &amp; Engineering Builds">
+                <p class="ch__date">GitHub · 34 Public Repositories</p>
+                <h3 class="ch__t">Independent Mobile &amp; Backend Systems</h3>
+                <p class="ch__org">github.com/Barani2504</p>
+                <ul class="ch__b">
+                  <li>Engineered AshCrypt (290+ Kotlin files, Hilt, Room, WorkManager, Tink AES-256-GCM, 30 unit tests, Macrobenchmark) and CoreCare Android (CameraX PPG DSP + 19 PHP endpoints).</li>
+                  <li>Built VoxBuds (Flutter iOS/Android + Vite web), CodeGoAI (React/Vite frontend + NestJS backend + NGINX + Redis + Judge0), and NOVA (<code>nova-assistant/</code> + <code>nova-backend/</code>).</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ Statement Footer ============ -->
+<div class="sfw">
+<footer class="sf" id="contact-footer" aria-labelledby="sfTitle">
+  <div class="sf__in">
+    <div class="sf__top">
+      <div class="sf__lead">
+        <p class="sf__eye"><i></i>Open for Full-Time iOS, Android &amp; Mobile Roles</p>
+        <h2 class="sf__h" id="sfTitle">Hiring a mobile builder?<span>Let's ship together.</span></h2>
+        <p class="sf__p">B.E. CSE Graduate (2022–2026) and iOS &amp; Android App Developer Intern (Nov 17, 2025 – Present). Shipping SwiftUI, Kotlin Jetpack Compose, Flutter, and On-Device ML products.</p>
+        <div class="sf__cta">
+          <button type="button" class="sf__btn" data-contact>Get in touch <b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></button>
+          <a href="assets/Barani_Resume.pdf" target="_blank" rel="noopener noreferrer" class="sf__ghost">Download Resume ↗</a>
+          <button type="button" class="sf__ghost" data-go="showcase">Inspect Projects</button>
+        </div>
+      </div>
+
+      <!-- Dedicated Non-Overlapping ASCII Portrait Frame -->
+      <figure class="sf__ascii-card" aria-label="ASCII portrait of Barani S">
+        <div class="sf__ascii-bar" aria-hidden="true">
+          <span class="sf__ascii-dots"><i></i><i></i><i></i></span>
+          <span>barani_s.ascii · PORTRAIT</span>
+          <span class="sf__ascii-tag">68×38</span>
+        </div>
+        <pre class="sf__ascii" aria-hidden="true">                      .. :-::.   .
+                      -:::
+                     ..                   .-
+                  .--..                     =
+                  :-:                        #.
+                  ..       .::.  ..          #+
+                         ++=+=+--+=::...   =#%#:
+                    ..  ++:.   .-:    ....-*##@#
+                    :*..-...    =: ..:::-=-##%@%
+                    :%=.*==---:-#*-:--==+=-+%#%+
+                     *#-##+====+**==+*++=- .-:
+                      *+-#*++++: : .::-=:
+                         .-=- .::--:::..  .--
+                             .-==::==.   -:.@%=:
+                           -:   :..    .==:-%@@%%#**#+--:
+                       .-=*#==-      .-===-*%%%%%@@@@@@@@%%#*+:
+                  :-=+#%%@%#:.+==-::-======@@@@%%%%%%%%%%@%%@@@%-
+               =#%@@@@@%%%%%:.:=----=====:*#*#%%#%%@@@%%%%%%%%%@@*
+             :%@@@%%%%#*+%@#*::------====*%++**#%%@@@%%@%%@@@@@%%@#
+           :*@%%%%@@@%%#*#%%@#-===++=+++%%#%%%@@@@@@@%%%%@@@@@@@@%@*
+          =@@%%%%@@@@@%%%##%@@#=+++++++%@#%@@@%%@@@@@%%%@%%@@@@@@@%@
+        :#@%%@%%%@@@@@%%@%%%#%@+=+++=+%%#%@%@@@@@@@@@%%%%%@@%%@@@@%%
+       :#@%%%%%@%%@@@@@%@@%@%#%%===-=%##%@@@@@@@@@@%@###%%%%%@@@@@@@
+      *@@%@%%%%%#%@%@@@@@@@@@%##%=::###%@@@@@@@@@@@%@#+*%%%@@@@@@@@@
+    =#@%%@@@@@%%#*%@@@@@@@@@%@@%%#.*#%@@%@@@@@@@@@@%@#=+%%@@@@@@@@@@
+  :#@@%@@@@%%%%%#=*%%@@@@@@@@@@@@%#%%@%@@@@@@@@@@@@@%#==#%@@@@%@@@@@
+-*@@%%@@@@@%%%##*+=#%%@@@@@@@@@%%#%%%%@@@@@@@@@@@@%%#*+:-%%%@@@@@@@@
+%%%%@@@@%%@@%%%#+: :#%%@@%%%@@%@%%%%%@@@@@@@@@@@@%%#*++=:*%%@%%%%%%%
+%%%%%%%%%%%###+:    =##%%@@@@@%%%%%%%%%%%%%%%%%%%%#*+++=--#####%%%%%
+%@%%#%%%%%##+.       +####%%%%@@%%@@%@@@@@@@@@@%%#***#**##%%%%@@@@%%
+=*@%%*#%#*+-         -#*********###%%#***####***++==+#@@@@@@@%%@@@@@
+=-*@%#**:          =+********+++++++=.    =++++++++*+=+%%%%%%%%%@@%%
+=:-%#+=:          :+**++*+**********+:...:+********++*==%@%@@@%%%@@@
+*:==:            .-:-+**+*****##*****=   :=====--------.-%%%%%%#####
++:                    .=+-..:-=++==-.     ..::::::::....:++==-=-----
+.                                           .::---========---:::.:..
+   :....             ...... .........                   ....:.:::=+:
+. :::.::...        .......::.::......       ........</pre>
+      </figure>
+    </div>
+    <div class="sf__cols">
+      <div><h3>Disciplines</h3><ul class="work"><li><a href="#works" data-door="0">iOS &amp; SwiftUI</a></li><li><a href="#works" data-door="1">Android &amp; Flutter</a></li><li><a href="#works" data-door="2">Full-Stack &amp; RAG</a></li><li><a href="#works" data-door="3">On-Device ML</a></li></ul></div>
+      <div><h3>Connect</h3><ul><li><a href="https://github.com/Barani2504" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li><li><a href="https://www.linkedin.com/in/barani-s-4a479930b" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li><li><a href="https://apps.apple.com/in/developer/saveetha-institute-of-medical-and-technical-sciences/id1800660344" target="_blank" rel="noopener noreferrer">App Store ↗</a></li></ul></div>
+      <div><h3>Status</h3><ul><li class="st">Intern · Nov 17, 2025 – Present</li><li class="st">B.E. CSE (2022–2026) · CGPA 8.0</li><li class="st">+91 7207360597</li><li class="st">Local time <span data-ftime>—</span></li></ul></div>
+    </div>
+    <div class="sf__bot"><span>© <span data-fyear>2026</span> Barani S. Built for hirers with precision.</span><span class="sf__legal"><a href="mailto:barani2504s@gmail.com">barani2504s@gmail.com</a></span><button data-go="home">Back to top ↑</button></div>
+  </div>
+  <p class="sf__word" aria-hidden="true"><span class="full">BARANI S</span><span class="short">BARANI</span></p>
+</footer>
+</div>
+
+<!-- ============ Floating Back to Top Button ============ -->
+<button class="totop" data-go="home" aria-label="Back to top"><svg class="ring" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/></svg><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg><span class="lbl">Back to top</span></button>
+
+<!-- ============ Door cursor + walk-through veil ============ -->
+<div class="door-cursor" id="doorCursor" aria-hidden="true">Click to enter</div>
+<div class="veil" id="veil" aria-hidden="true" hidden></div>
+<div class="shade" id="shade" aria-hidden="true" hidden></div>
+<div class="passage" id="passage" aria-hidden="true" hidden></div>
+
+<!-- ============ Skill Exhibition Room (Opens Through Doors) ============ -->
+<div class="roomv" id="roomv" role="dialog" aria-modal="true" data-lenis-prevent hidden>
+  <div class="roomv__glow" id="roomvGlow" aria-hidden="true"></div>
+  <div class="wrap roomv__wrap">
+    <div class="roomv__top">
+      <button class="roomv__chip" id="roomvBack">← Back to the doors</button>
+      <span class="roomv__door" id="roomvDoor">Door 01 · iOS &amp; SwiftUI</span>
+    </div>
+    <section class="roomv__intro">
+      <h1 class="roomv__title" id="roomvTitle">iOS Native &amp; App Store</h1>
+      <p class="roomv__desc" id="roomvDesc">Production iOS applications built with Swift, SwiftUI, UIKit, Combine, Core Data, and TensorFlow Lite.</p>
+      <span class="count roomv__count" id="roomvCount">04 Featured Projects</span>
+    </section>
+    <section class="stack roomv__stack" id="roomvStack" aria-label="Projects"></section>
+    <div class="outro roomv__outro">
+      <p>Interested in reviewing code or hiring Barani for your mobile team?</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a href="https://github.com/Barani2504" target="_blank" rel="noopener noreferrer" class="pill pill--dark"><span class="pill__in">Explore GitHub ↗</span></a>
+        <a href="https://apps.apple.com/in/developer/saveetha-institute-of-medical-and-technical-sciences/id1800660344" target="_blank" rel="noopener noreferrer" class="pill pill--outline"><span class="pill__in">App Store Profile ↗</span></a>
+        <button class="roomv__chip" id="roomvBackBottom">Back to the doors ↑</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ Legendary 24K Gold Holo Card Modal ============ -->
+<div class="holo" id="holo" role="dialog" aria-modal="true" aria-label="Barani S 24K Gold Developer Card" hidden>
+  <div class="holo__ld" id="holoLd" aria-hidden="true">
+    <div class="cl" aria-hidden="true">
+      <p class="cl__name">Barani S ★</p>
+      <div class="cl__line"><i></i></div>
+      <p class="cl__row"><span>Summoning Holo Card</span><b id="holoPct">0%</b></p>
+    </div>
+  </div>
+  <div class="holo__lite" id="holoLite" hidden>
+    <button class="hc" id="hc" aria-label="Flip developer card">
+      <i class="hc__aura"></i>
+      <span class="hc__in">
+        <!-- FRONT OF 24K GOLD DEVELOPER CARD -->
+        <span class="hc__face hc__front pk-card pk-card--gold">
+          <div class="pk-card__glare"></div>
+          <div class="pk-card__holo"></div>
+          <div class="pk-card__gold-texture" aria-hidden="true"></div>
+          <div class="pk-card__sparkles" aria-hidden="true"></div>
+
+          <div class="pk-card__border">
+            <div class="pk-card__inner">
+              <div class="pk-card__header">
+                <div class="pk-card__meta-left">
+                  <div class="pk-card__stage-row">
+                    <span class="pk-card__stage">STAGE 2</span>
+                    <span class="pk-card__substage">B.E. CSE '26 · SIMATS Intern</span>
+                    <span class="pk-card__psa">PSA 10 24K GOLD</span>
+                  </div>
+                  <h2 class="pk-card__name">BARANI S <span class="pk-card__vmax">24K GOLD VMAX</span></h2>
+                </div>
+                <div class="pk-card__hp-wrap">
+                  <span class="pk-card__hp-label">HP</span>
+                  <span class="pk-card__hp">9999</span>
+                  <span class="pk-card__energy pk-card__energy--gold" title="24K Gold Master">👑</span>
+                </div>
+              </div>
+
+              <div class="pk-card__art-frame">
+                <div class="pk-card__art-bg"></div>
+                <img src="assets/hero-portrait.webp" alt="Barani S 24K Gold Card Portrait" class="pk-card__art-img" width="400" height="400" loading="eager">
+                <div class="pk-card__art-fx" aria-hidden="true">
+                  <i class="pk-fx-sparkle s1">✦</i>
+                  <i class="pk-fx-sparkle s2">★</i>
+                  <i class="pk-fx-sparkle s3">✦</i>
+                </div>
+                <div class="pk-card__edition-badge">iOS &amp; ANDROID ★★★</div>
+                <div class="pk-card__rarity-badge">MOBILE ARCHITECT</div>
+              </div>
+
+              <div class="pk-card__ribbon">
+                <span>NO. 001 · APP STORE &amp; GITHUB · 100+ STUDENTS MENTORED · CGPA 8.0</span>
+              </div>
+
+              <div class="pk-card__ability">
+                <div class="pk-card__ability-title">
+                  <span class="pk-card__ability-badge">ABILITY</span>
+                  <b class="pk-card__ability-name">Dual-Platform Native Shipper</b>
+                </div>
+                <p class="pk-card__ability-desc">
+                  Passive: Builds offline-first SwiftUI &amp; Jetpack Compose apps with Hilt, Room, Core Data, CameraX PPG, and on-device YOLOv8 TensorFlow Lite inference.
+                </p>
+              </div>
+
+              <div class="pk-card__skills-grid" aria-label="Production Apps and Metrics">
+                <div class="pk-skill-bar">
+                  <div class="pk-skill-bar__head">
+                    <span class="pk-skill-bar__label">🤖 AshCrypt Android</span>
+                    <span class="pk-skill-bar__pct">290+</span>
+                  </div>
+                  <div class="pk-skill-bar__sub">Kotlin Files · Hilt · Room · Tink</div>
+                  <div class="pk-skill-bar__track"><div class="pk-skill-bar__fill" style="width: 99%"></div></div>
+                </div>
+                <div class="pk-skill-bar">
+                  <div class="pk-skill-bar__head">
+                    <span class="pk-skill-bar__label">🔬 SIMATS Renal Calculi</span>
+                    <span class="pk-skill-bar__pct">TFLite</span>
+                  </div>
+                  <div class="pk-skill-bar__sub">YOLOv8 · Swift NMS · App Store</div>
+                  <div class="pk-skill-bar__track"><div class="pk-skill-bar__fill" style="width: 97%"></div></div>
+                </div>
+                <div class="pk-skill-bar">
+                  <div class="pk-skill-bar__head">
+                    <span class="pk-skill-bar__label">❤️ CoreCare iOS &amp; Android</span>
+                    <span class="pk-skill-bar__pct">PPG</span>
+                  </div>
+                  <div class="pk-skill-bar__sub">CameraX · FIR + FFT · 19 APIs</div>
+                  <div class="pk-skill-bar__track"><div class="pk-skill-bar__fill" style="width: 98%"></div></div>
+                </div>
+                <div class="pk-skill-bar">
+                  <div class="pk-skill-bar__head">
+                    <span class="pk-skill-bar__label">⚡ CodeGoAI &amp; VoxBuds</span>
+                    <span class="pk-skill-bar__pct">96%</span>
+                  </div>
+                  <div class="pk-skill-bar__sub">Flutter · NestJS · Redis · Judge0</div>
+                  <div class="pk-skill-bar__track"><div class="pk-skill-bar__fill" style="width: 96%"></div></div>
+                </div>
+              </div>
+
+              <div class="pk-card__attacks">
+                <div class="pk-attack">
+                  <div class="pk-attack__cost">
+                    <span class="pk-card__energy pk-card__energy--gold">👑</span>
+                    <span class="pk-card__energy pk-card__energy--lightning">⚡</span>
+                    <span class="pk-card__energy pk-card__energy--metal">⚙️</span>
+                  </div>
+                  <div class="pk-attack__info">
+                    <b class="pk-attack__name">Store &amp; Release Pipeline</b>
+                    <p class="pk-attack__desc">Ships TestFlight &amp; App Store Connect releases plus R8/Macrobenchmark verified Android builds.</p>
+                  </div>
+                  <span class="pk-attack__dmg">9999+</span>
+                </div>
+
+                <div class="pk-attack pk-attack--ult">
+                  <div class="pk-attack__cost">
+                    <span class="pk-card__energy pk-card__energy--gold">👑</span>
+                    <span class="pk-card__energy pk-card__energy--psychic">🔮</span>
+                    <span class="pk-card__energy pk-card__energy--lightning">⚡</span>
+                  </div>
+                  <div class="pk-attack__info">
+                    <b class="pk-attack__name">On-Device ML &amp; PPG Strike</b>
+                    <p class="pk-attack__desc">Fuses YOLOv8 TensorFlow Lite vision, real-time camera PPG FFT signal processing, and Tink AES-256-GCM security.</p>
+                  </div>
+                  <span class="pk-attack__dmg pk-attack__dmg--inf">∞</span>
+                </div>
+              </div>
+
+              <div class="pk-card__rule-box">
+                <b>24K HIRER PROOF RULE:</b> B.E. CSE Graduate (2022–2026) &amp; Active Mobile Intern (Nov 17, 2025 – Present), ready for day-one mobile impact.
+              </div>
+
+              <div class="pk-card__bottom-stats">
+                <div class="pk-stat"><span class="pk-stat__label">weakness</span><span class="pk-stat__val">☕ ×0 (Immune)</span></div>
+                <div class="pk-stat"><span class="pk-stat__label">resistance</span><span class="pk-stat__val">🐛 -9999 · ⚡ Offline</span></div>
+                <div class="pk-stat"><span class="pk-stat__label">retreat</span><span class="pk-stat__val">0 (Instant)</span></div>
+              </div>
+
+              <div class="pk-card__footer">
+                <span>Illus. Barani S</span>
+                <span>001/001 24K GOLD PROOF</span>
+                <span>©2026 Barani S Portfolio</span>
+              </div>
+            </div>
+          </div>
+        </span>
+
+        <!-- BACK OF CARD -->
+        <span class="hc__face hc__back pk-card pk-card--back pk-card--gold-back">
+          <div class="pk-card__glare"></div>
+          <div class="pk-card__holo"></div>
+          <div class="pk-card__gold-texture" aria-hidden="true"></div>
+
+          <div class="pk-back__body">
+            <div class="pk-back__frame">
+              <div class="pk-back__nebula"></div>
+              <div class="pk-back__title pk-back__title--top">
+                <span class="pk-back__logo">DEVELOPER</span>
+              </div>
+              <div class="pk-back__ball-wrap">
+                <div class="pk-back__ball-aura"></div>
+                <div class="pk-back__ball">
+                  <div class="pk-back__ball-half pk-back__ball-half--top"></div>
+                  <div class="pk-back__ball-band">
+                    <div class="pk-back__ball-btn">
+                      <div class="pk-back__ball-core">BS</div>
+                    </div>
+                  </div>
+                  <div class="pk-back__ball-half pk-back__ball-half--bot"></div>
+                </div>
+                <div class="pk-back__swirl-arc a1"></div>
+                <div class="pk-back__swirl-arc a2"></div>
+              </div>
+              <div class="pk-back__badge">
+                <span class="pk-back__badge-sub">VERIFIED 24K GOLD iOS &amp; ANDROID CREDENTIAL</span>
+                <b class="pk-back__badge-name">BARANI S · B.E. CSE '26</b>
+              </div>
+              <div class="pk-back__links" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
+                <a href="https://github.com/Barani2504" target="_blank" rel="noopener noreferrer" class="pk-back__btn" onclick="event.stopPropagation()">GitHub ↗</a>
+                <a href="assets/Barani_Resume.pdf" target="_blank" rel="noopener noreferrer" class="pk-back__btn" onclick="event.stopPropagation()">Resume PDF ↗</a>
+              </div>
+              <div class="pk-back__title pk-back__title--bot">
+                <span class="pk-back__logo">BARANI S</span>
+              </div>
+              <div class="pk-back__foot-note">
+                <span>★ 24K GOLD PROOF · TAP ANYWHERE TO FLIP ↺ ★</span>
+              </div>
+            </div>
+          </div>
+        </span>
+      </span>
+    </button>
+    <p class="hc__hint"><span class="hc__hm">Move across the card</span><span class="hc__ht">Tilt or drag it</span> · tap to flip</p>
+  </div>
+  <button class="holo__x" id="holoClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>Close</button>
+</div>
+
+<!-- ============ Intro Video Reel Modal (#reelModal) ============ -->
+<div class="reel-modal" id="reelModal" role="dialog" aria-modal="true" aria-label="Barani S Intro Video Reel" hidden>
+  <div class="reel-modal__panel">
+    <div class="reel-modal__head">
+      <h3>Barani S — Intro Reel</h3>
+      <button type="button" class="x-btn" id="reelClose" style="position:static" aria-label="Close Video">✕</button>
+    </div>
+    <div class="reel-modal__video-wrap">
+      <video id="reelVideo" src="assets/hero-video.mp4" playsinline loop poster="assets/hero-image.png"></video>
+    </div>
+    <div class="reel-modal__controls">
+      <button type="button" class="reel-modal__btn" id="reelPlayBtn">⏸ Pause</button>
+      <button type="button" class="reel-modal__btn" id="reelMuteBtn">🔊 Sound On</button>
+      <div class="reel-modal__bar" id="reelBar"><i id="reelFill"></i></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ Full App Store Sheet Modal (#sheetModal) ============ -->
+<div class="reel-modal" id="sheetModal" role="dialog" aria-modal="true" aria-label="App Store Full Sheet Preview" hidden>
+  <div class="reel-modal__panel reel-modal__panel--wide">
+    <div class="reel-modal__head">
+      <h3 id="sheetTitle">Apple App Store Sheet</h3>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <a id="sheetExtLink" href="https://apps.apple.com/in/developer/saveetha-institute-of-medical-and-technical-sciences/id1800660344" target="_blank" rel="noopener noreferrer" class="reel-modal__btn">Open App Store ↗</a>
+        <button type="button" class="x-btn" id="sheetClose" style="position:static" aria-label="Close Store Sheet">✕</button>
+      </div>
+    </div>
+    <div class="sheet-scroller">
+      <img id="sheetImg" src="assets/appstore-renal-full.png" alt="Full App Store listing screenshot">
+    </div>
+  </div>
+</div>
+
+<!-- ============ Nav Menu Drawer ============ -->
+<div class="navm" id="navm" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="shell navm__top">
+    <span class="brand"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="currentColor"><path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/></svg>Barani S</span>
+    <button class="close-btn" id="navClose"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4l16 16M20 4 4 20"/></svg>Close</button>
+  </div>
+  <nav class="shell navm__nav" aria-label="Menu">
+    <ul id="navList">
+      <li><button class="navm__item" data-go="home" style="--d:60ms"><small>01</small><span>Home</span></button></li>
+      <li><button class="navm__item" data-door="0" style="--d:110ms"><small>02</small><span>iOS &amp; SwiftUI Apps</span></button></li>
+      <li><button class="navm__item" data-door="1" style="--d:160ms"><small>03</small><span>Android &amp; Flutter</span></button></li>
+      <li><button class="navm__item" data-door="2" style="--d:210ms"><small>04</small><span>Full-Stack &amp; RAG</span></button></li>
+      <li><button class="navm__item" data-door="3" style="--d:260ms"><small>05</small><span>On-Device ML</span></button></li>
+      <li><button class="navm__item" data-go="showcase" style="--d:310ms"><small>06</small><span>Projects Studio</span></button></li>
+      <li><button class="navm__item" data-go="about" style="--d:360ms"><small>07</small><span>Experience &amp; B.E.</span></button></li>
+      <li><a class="navm__item" href="assets/Barani_Resume.pdf" target="_blank" rel="noopener noreferrer" style="--d:410ms"><small>08</small><span>Resume PDF ↗</span></a></li>
+    </ul>
+  </nav>
+  <div class="shell navm__bot">
+    <span>Chennai, IN<span data-navtime></span></span>
+    <button id="navStart" style="min-height:44px">Hire Barani / Contact →</button>
+  </div>
+</div>
+
+<!-- ============ Request / Contact Modal ============ -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" data-lenis-prevent hidden>
+  <div class="modal__panel" id="mPanel" data-lenis-prevent>
+    <button type="button" class="x-btn" id="mClose" aria-label="Close"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4l16 16M20 4 4 20"/></svg></button>
+    <div id="mForm">
+      <div class="mhead"><p>Hire or Collaborate</p><h2 id="mTitle">Let's build your next mobile product.</h2></div>
+      <div class="mquick" aria-label="Direct contact channels">
+        <button type="button" class="mquick__chip" id="copyEmailBtn">📋 barani2504s@gmail.com</button>
+        <a href="tel:+917207360597" class="mquick__chip">📞 +91 7207360597</a>
+        <a href="https://www.linkedin.com/in/barani-s-4a479930b" target="_blank" rel="noopener noreferrer" class="mquick__chip">LinkedIn ↗</a>
+      </div>
+      <form class="mform" id="reqForm">
+        <label for="f-name"><span>Name</span><input id="f-name" name="name" type="text" required maxlength="80" placeholder="Your name or company" autocomplete="name"></label>
+        <label for="f-email"><span>Email</span><input id="f-email" name="email" type="email" required maxlength="120" placeholder="you@company.com" autocomplete="email"></label>
+        <label for="f-project"><span>Role / Project Details</span><textarea id="f-project" name="project" rows="4" required maxlength="1500" placeholder="Tell me about your iOS, Android, or Flutter role, project scope, or interview schedule."></textarea></label>
+        <div class="mform__bot">
+          <small>Replies within 24h · Opens Mail / Gmail</small>
+          <button type="submit" class="pill pill--dark pill--arrow" id="mSend">
+            <span class="pill__in"><span id="mSendLbl">Prepare Message</span>
+              <span class="pill__badge"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </span>
+          </button>
+        </div>
+      </form>
+    </div>
+    <div id="mSuccess" class="msuccess" hidden>
+      <div class="msuccess__badge" aria-hidden="true">✓</div>
+      <h2>Your message is ready!</h2>
+      <p id="mSuccessText">Choose how you'd like to send your inquiry to Barani S (barani2504s@gmail.com).</p>
+      <div class="msuccess__actions">
+        <a id="mGmailLink" href="#" target="_blank" rel="noopener noreferrer" class="pill pill--dark pill--arrow">
+          <span class="pill__in">Send via Gmail Web ↗</span>
+        </a>
+        <a id="mMailtoLink" href="#" class="pill pill--outline">
+          <span class="pill__in">Open Mail App ↗</span>
+        </a>
+        <button type="button" id="mCopyMsgBtn" class="pill pill--outline">
+          <span class="pill__in">Copy Full Message</span>
+        </button>
+      </div>
+      <p class="msuccess__alt">Or reach out directly: <button type="button" id="mResetBtn">Edit message</button> · <a href="tel:+917207360597">+91 7207360597</a></p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Copied to clipboard!</div>
+
+<!-- JavaScript Module -->
+<script type="importmap">
+{ "imports": { "lenis": "./vendor/lenis.min.mjs" } }
+</script>
+<script type="module" src="js/main.js?v=5.0"></script>
+
+</body>
+</html>
