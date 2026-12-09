@@ -4629,8 +4629,17 @@ html[data-mode="dark"] .sc-arch-card {
   display: grid;
   place-items: center;
   font-size: 1.25rem;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   flex: none;
+  overflow: hidden;
+  box-shadow: 0 8px 18px -10px rgba(0, 0, 0, 0.55);
+}
+.sc-arch-ico img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: inherit;
 }
 .sc-arch-info h4 {
   font-size: clamp(1.35rem, 2.3vw, 1.85rem);

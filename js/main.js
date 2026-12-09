@@ -935,9 +935,9 @@ function liquidReveal(stage, canvas, afterSrc, { brushRadius = 140, decay = 0.01
   const ICONS = [
     'assets/renal-icon-appstore.png',
     'assets/corecare-icon-appstore.png',
-    'assets/corecare-icon.jpg',
+    'assets/ashcrypt-icon.png',
     'assets/hair-icon-appstore.png',
-    'assets/renal-icon.png',
+    'assets/voxbuds-icon.png',
     'assets/hair-icon.png'
   ];
 
@@ -1094,7 +1094,8 @@ const ROOMS_DATA = [
     projects: [
       {
         icon: '🔐',
-        iconBg: '#2e1d27',
+        iconImg: 'assets/ashcrypt-icon.png',
+        iconBg: '#0f0a12',
         num: '01 / 03',
         isStoreApp: true,
         storeType: 'web',
@@ -1170,7 +1171,8 @@ const ROOMS_DATA = [
       },
       {
         icon: '🎧',
-        iconBg: '#1d2735',
+        iconImg: 'assets/voxbuds-icon.png',
+        iconBg: '#0c1024',
         num: '03 / 03',
         isStoreApp: true,
         storeType: 'web',
